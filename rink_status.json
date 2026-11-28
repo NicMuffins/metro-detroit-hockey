@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-27T19:50:25Z",
+  "generated_at": "2026-11-28T18:43:38Z",
   "window": [
-    "2026-11-27",
-    "2026-12-10"
+    "2026-11-28",
+    "2026-12-11"
   ],
-  "total_sessions": 314,
+  "total_sessions": 304,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 13,
+      "sessions": 12,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 30,
+      "sessions": 29,
       "error": null
     },
     {
@@ -52,7 +52,7 @@
       "id": "novi",
       "name": "Novi Ice Arena",
       "source": "ice_finder",
-      "sessions": 8,
+      "sessions": 7,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "id": "hartland",
       "name": "Hartland Ice House",
       "source": "finnly",
-      "sessions": 9,
+      "sessions": 7,
       "error": null
     },
     {
@@ -124,20 +124,20 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5564 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5562 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
       "name": "Jackson Optimist Ice Arena \u2013 Jackson",
       "source": "jackson_vision",
-      "sessions": 2,
+      "sessions": 1,
       "error": null
     },
     {
       "id": "trenton",
       "name": "Kennedy Recreation Center \u2013 Trenton",
       "source": "daysmart",
-      "sessions": 11,
+      "sessions": 12,
       "error": null
     },
     {
@@ -151,14 +151,14 @@
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 30,
+      "sessions": 29,
       "error": null
     },
     {
       "id": "hazel-park",
       "name": "Hazel Park Ice Arena",
       "source": "bond",
-      "sessions": 26,
+      "sessions": 24,
       "error": null
     },
     {
@@ -166,7 +166,7 @@
       "name": "St Clair Shores Civic Arena",
       "source": "scs_pdf",
       "sessions": 0,
-      "error": null
+      "error": "PdfminerException: No /Root object! - Is this really a PDF?"
     },
     {
       "id": "ottawa-park",
@@ -179,28 +179,28 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 8,
+      "sessions": 5,
       "error": null
     },
     {
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 15,
+      "sessions": 16,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 18,
+      "sessions": 17,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 13,
+      "sessions": 14,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 1,
+      "sessions": 3,
       "error": null
     },
     {
@@ -235,7 +235,7 @@
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 10,
+      "sessions": 8,
       "error": null
     }
   ]
