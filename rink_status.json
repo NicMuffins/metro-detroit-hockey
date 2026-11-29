@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-28T18:43:38Z",
+  "generated_at": "2026-11-29T19:02:35Z",
   "window": [
-    "2026-11-28",
-    "2026-12-11"
+    "2026-11-29",
+    "2026-12-12"
   ],
-  "total_sessions": 304,
+  "total_sessions": 281,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 12,
+      "sessions": 10,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 29,
+      "sessions": 27,
       "error": null
     },
     {
@@ -52,7 +52,7 @@
       "id": "novi",
       "name": "Novi Ice Arena",
       "source": "ice_finder",
-      "sessions": 7,
+      "sessions": 5,
       "error": null
     },
     {
@@ -115,7 +115,7 @@
       "id": "allen-park",
       "name": "Frank J. Lada Civic Arena \u2013 Allen Park",
       "source": "allen_park",
-      "sessions": 8,
+      "sessions": 7,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5562 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5565 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
@@ -151,14 +151,14 @@
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 29,
+      "sessions": 26,
       "error": null
     },
     {
       "id": "hazel-park",
       "name": "Hazel Park Ice Arena",
       "source": "bond",
-      "sessions": 24,
+      "sessions": 22,
       "error": null
     },
     {
@@ -179,7 +179,7 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 5,
+      "sessions": 4,
       "error": null
     },
     {
@@ -193,7 +193,7 @@
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 17,
+      "sessions": 15,
       "error": null
     },
     {
@@ -207,14 +207,14 @@
       "id": "tam-o-shanter",
       "name": "Tam-O-Shanter Ice Rink \u2013 Sylvania, OH",
       "source": "daysmart",
-      "sessions": 11,
+      "sessions": 10,
       "error": null
     },
     {
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 3,
+      "sessions": 1,
       "error": null
     },
     {
@@ -228,14 +228,14 @@
       "id": "biggby-east-lansing",
       "name": "Biggby Ice Cube \u2013 East Lansing",
       "source": "ice_finder",
-      "sessions": 7,
+      "sessions": 4,
       "error": null
     },
     {
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 8,
+      "sessions": 6,
       "error": null
     }
   ]
