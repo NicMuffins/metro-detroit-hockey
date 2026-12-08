@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T00:22:33Z",
+  "generated_at": "2026-12-08T22:15:49Z",
   "window": [
-    "2026-12-07",
-    "2026-12-20"
+    "2026-12-08",
+    "2026-12-21"
   ],
-  "total_sessions": 295,
+  "total_sessions": 298,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
@@ -31,7 +31,7 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 30,
+      "sessions": 31,
       "error": null
     },
     {
@@ -59,7 +59,7 @@
       "id": "canton",
       "name": "Arctic Edge Ice Arena \u2013 Canton",
       "source": "ics",
-      "sessions": 0,
+      "sessions": 1,
       "error": null
     },
     {
@@ -73,7 +73,7 @@
       "id": "westland",
       "name": "Mike Modano Ice Arena \u2013 Westland",
       "source": "ics",
-      "sessions": 1,
+      "sessions": 2,
       "error": null
     },
     {
@@ -87,14 +87,14 @@
       "id": "suburban-farmington-hills",
       "name": "Suburban Ice \u2013 Farmington Hills",
       "source": "ice_finder",
-      "sessions": 5,
+      "sessions": 11,
       "error": null
     },
     {
       "id": "hartland",
       "name": "Hartland Ice House",
       "source": "finnly",
-      "sessions": 8,
+      "sessions": 6,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Just a moment...', 44995 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5561 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
@@ -137,7 +137,7 @@
       "id": "trenton",
       "name": "Kennedy Recreation Center \u2013 Trenton",
       "source": "daysmart",
-      "sessions": 14,
+      "sessions": 13,
       "error": null
     },
     {
@@ -186,21 +186,21 @@
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 11,
+      "sessions": 10,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 14,
+      "sessions": 15,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 14,
+      "sessions": 15,
       "error": null
     },
     {
