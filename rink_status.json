@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T19:05:54Z",
+  "generated_at": "2026-12-08T00:22:33Z",
   "window": [
-    "2026-12-06",
-    "2026-12-19"
+    "2026-12-07",
+    "2026-12-20"
   ],
-  "total_sessions": 294,
+  "total_sessions": 295,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 12,
+      "sessions": 13,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 27,
+      "sessions": 30,
       "error": null
     },
     {
@@ -73,7 +73,7 @@
       "id": "westland",
       "name": "Mike Modano Ice Arena \u2013 Westland",
       "source": "ics",
-      "sessions": 2,
+      "sessions": 1,
       "error": null
     },
     {
@@ -130,14 +130,14 @@
       "id": "jackson",
       "name": "Jackson Optimist Ice Arena \u2013 Jackson",
       "source": "jackson_vision",
-      "sessions": 7,
+      "sessions": 8,
       "error": null
     },
     {
       "id": "trenton",
       "name": "Kennedy Recreation Center \u2013 Trenton",
       "source": "daysmart",
-      "sessions": 13,
+      "sessions": 14,
       "error": null
     },
     {
@@ -151,14 +151,14 @@
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 29,
+      "sessions": 30,
       "error": null
     },
     {
       "id": "hazel-park",
       "name": "Hazel Park Ice Arena",
       "source": "bond",
-      "sessions": 20,
+      "sessions": 22,
       "error": null
     },
     {
@@ -179,21 +179,21 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 14,
+      "sessions": 13,
       "error": null
     },
     {
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 12,
+      "sessions": 11,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 15,
+      "sessions": 14,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 2,
+      "sessions": 1,
       "error": null
     },
     {
@@ -228,14 +228,14 @@
       "id": "biggby-east-lansing",
       "name": "Biggby Ice Cube \u2013 East Lansing",
       "source": "ice_finder",
-      "sessions": 7,
+      "sessions": 6,
       "error": null
     },
     {
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 10,
+      "sessions": 8,
       "error": null
     }
   ]
