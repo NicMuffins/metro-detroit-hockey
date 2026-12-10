@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T22:15:49Z",
+  "generated_at": "2026-12-10T01:20:50Z",
   "window": [
-    "2026-12-08",
-    "2026-12-21"
+    "2026-12-09",
+    "2026-12-22"
   ],
-  "total_sessions": 298,
+  "total_sessions": 303,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
@@ -59,7 +59,7 @@
       "id": "canton",
       "name": "Arctic Edge Ice Arena \u2013 Canton",
       "source": "ics",
-      "sessions": 1,
+      "sessions": 2,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5561 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5565 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
@@ -151,7 +151,7 @@
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 30,
+      "sessions": 29,
       "error": null
     },
     {
@@ -179,28 +179,28 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 13,
+      "sessions": 15,
       "error": null
     },
     {
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 10,
+      "sessions": 9,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 15,
+      "sessions": 17,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 15,
+      "sessions": 16,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 1,
+      "sessions": 2,
       "error": null
     },
     {
