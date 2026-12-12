@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T04:12:50Z",
+  "generated_at": "2026-12-12T03:59:46Z",
   "window": [
-    "2026-12-10",
-    "2026-12-23"
+    "2026-12-11",
+    "2026-12-24"
   ],
-  "total_sessions": 296,
+  "total_sessions": 295,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 16,
+      "sessions": 17,
       "error": null
     },
     {
@@ -80,14 +80,14 @@
       "id": "taylor",
       "name": "Taylor Sportsplex",
       "source": "daysmart",
-      "sessions": 9,
+      "sessions": 8,
       "error": null
     },
     {
       "id": "suburban-farmington-hills",
       "name": "Suburban Ice \u2013 Farmington Hills",
       "source": "ice_finder",
-      "sessions": 11,
+      "sessions": 12,
       "error": null
     },
     {
@@ -108,22 +108,23 @@
       "id": "southgate",
       "name": "Southgate Civic Arena",
       "source": "daysmart",
-      "sessions": 5,
+      "sessions": 4,
       "error": null
     },
     {
       "id": "allen-park",
       "name": "Frank J. Lada Civic Arena \u2013 Allen Park",
       "source": "allen_park",
-      "sessions": 10,
+      "sessions": 9,
       "error": null
     },
     {
       "id": "wyandotte",
       "name": "Yack Arena \u2013 Wyandotte",
       "source": "static_weekly",
-      "sessions": 0,
-      "error": "RuntimeError: rink page ('Facilities \u2022 Yack Arena') no longer matches 'Tuesday,?\\\\s*Wednesday,?\\\\s*and\\\\s*Thursday\\\\s*Mornings\\\\s*9\\\\s*am\\\\s*to\\\\s*10:50\\\\s*am' \u2014 schedule may have changed; update rinks.json"
+      "sessions": 6,
+      "error": null,
+      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5563 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
@@ -150,14 +151,14 @@
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 28,
+      "sessions": 27,
       "error": null
     },
     {
       "id": "hazel-park",
       "name": "Hazel Park Ice Arena",
       "source": "bond",
-      "sessions": 20,
+      "sessions": 18,
       "error": null
     },
     {
@@ -185,21 +186,21 @@
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 9,
+      "sessions": 7,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 18,
+      "sessions": 17,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 17,
+      "sessions": 18,
       "error": null
     },
     {
