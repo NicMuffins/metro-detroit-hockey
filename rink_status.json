@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T02:36:36Z",
+  "generated_at": "2026-12-14T02:22:21Z",
   "window": [
-    "2026-12-12",
-    "2026-12-25"
+    "2026-12-13",
+    "2026-12-26"
   ],
-  "total_sessions": 277,
+  "total_sessions": 292,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 16,
+      "sessions": 17,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 29,
+      "sessions": 32,
       "error": null
     },
     {
@@ -73,7 +73,7 @@
       "id": "westland",
       "name": "Mike Modano Ice Arena \u2013 Westland",
       "source": "ics",
-      "sessions": 2,
+      "sessions": 3,
       "error": null
     },
     {
@@ -87,7 +87,7 @@
       "id": "suburban-farmington-hills",
       "name": "Suburban Ice \u2013 Farmington Hills",
       "source": "ice_finder",
-      "sessions": 11,
+      "sessions": 10,
       "error": null
     },
     {
@@ -122,14 +122,15 @@
       "id": "wyandotte",
       "name": "Yack Arena \u2013 Wyandotte",
       "source": "static_weekly",
-      "sessions": 0,
-      "error": "UnexpectedAlertPresentException: Alert Text: Cannot determine your current location.\nMessage: unexpected alert open: {Alert text : Cannot determine your current location.}\n  (Session info: chrome=158.0.8127.88)\nStacktrace:\n#0 0x58f3ddc3108a <unknown>\n#1 0x58f3dd424935 <unknown>\n#2 0x58f3dd4a2972 <un"
+      "sessions": 6,
+      "error": null,
+      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5564 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
       "name": "Jackson Optimist Ice Arena \u2013 Jackson",
       "source": "jackson_vision",
-      "sessions": 7,
+      "sessions": 9,
       "error": null
     },
     {
@@ -157,7 +158,7 @@
       "id": "hazel-park",
       "name": "Hazel Park Ice Arena",
       "source": "bond",
-      "sessions": 18,
+      "sessions": 20,
       "error": null
     },
     {
@@ -171,7 +172,7 @@
       "id": "ottawa-park",
       "name": "Ottawa Park Ice Rink \u2013 Toledo, OH",
       "source": "daysmart",
-      "sessions": 1,
+      "sessions": 2,
       "error": null
     },
     {
@@ -192,28 +193,28 @@
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 14,
+      "sessions": 16,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 16,
+      "sessions": 17,
       "error": null
     },
     {
       "id": "tam-o-shanter",
       "name": "Tam-O-Shanter Ice Rink \u2013 Sylvania, OH",
       "source": "daysmart",
-      "sessions": 9,
+      "sessions": 10,
       "error": null
     },
     {
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 5,
+      "sessions": 2,
       "error": null
     },
     {
@@ -234,7 +235,7 @@
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 10,
+      "sessions": 9,
       "error": null
     }
   ]
