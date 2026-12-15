@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T02:22:21Z",
+  "generated_at": "2026-12-15T08:21:27Z",
   "window": [
-    "2026-12-13",
-    "2026-12-26"
+    "2026-12-15",
+    "2026-12-28"
   ],
-  "total_sessions": 292,
+  "total_sessions": 296,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
@@ -59,7 +59,7 @@
       "id": "canton",
       "name": "Arctic Edge Ice Arena \u2013 Canton",
       "source": "ics",
-      "sessions": 3,
+      "sessions": 4,
       "error": null
     },
     {
@@ -80,21 +80,21 @@
       "id": "taylor",
       "name": "Taylor Sportsplex",
       "source": "daysmart",
-      "sessions": 8,
+      "sessions": 10,
       "error": null
     },
     {
       "id": "suburban-farmington-hills",
       "name": "Suburban Ice \u2013 Farmington Hills",
       "source": "ice_finder",
-      "sessions": 10,
+      "sessions": 11,
       "error": null
     },
     {
       "id": "hartland",
       "name": "Hartland Ice House",
       "source": "finnly",
-      "sessions": 4,
+      "sessions": 2,
       "error": null
     },
     {
@@ -124,13 +124,13 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5564 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Just a moment...', 45025 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
       "name": "Jackson Optimist Ice Arena \u2013 Jackson",
       "source": "jackson_vision",
-      "sessions": 9,
+      "sessions": 10,
       "error": null
     },
     {
@@ -151,14 +151,14 @@
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 26,
+      "sessions": 22,
       "error": null
     },
     {
       "id": "hazel-park",
       "name": "Hazel Park Ice Arena",
       "source": "bond",
-      "sessions": 20,
+      "sessions": 22,
       "error": null
     },
     {
@@ -186,35 +186,35 @@
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 7,
+      "sessions": 6,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 16,
+      "sessions": 19,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 17,
+      "sessions": 16,
       "error": null
     },
     {
       "id": "tam-o-shanter",
       "name": "Tam-O-Shanter Ice Rink \u2013 Sylvania, OH",
       "source": "daysmart",
-      "sessions": 10,
+      "sessions": 11,
       "error": null
     },
     {
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 2,
+      "sessions": 0,
       "error": null
     },
     {
@@ -228,14 +228,14 @@
       "id": "biggby-east-lansing",
       "name": "Biggby Ice Cube \u2013 East Lansing",
       "source": "ice_finder",
-      "sessions": 7,
+      "sessions": 8,
       "error": null
     },
     {
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 9,
+      "sessions": 11,
       "error": null
     }
   ]
