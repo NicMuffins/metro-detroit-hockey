@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T20:11:42Z",
+  "generated_at": "2026-12-17T17:07:59Z",
   "window": [
-    "2026-12-16",
-    "2026-12-29"
+    "2026-12-17",
+    "2026-12-30"
   ],
-  "total_sessions": 316,
+  "total_sessions": 326,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 18,
+      "sessions": 20,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 32,
+      "sessions": 33,
       "error": null
     },
     {
@@ -52,14 +52,14 @@
       "id": "novi",
       "name": "Novi Ice Arena",
       "source": "ice_finder",
-      "sessions": 8,
+      "sessions": 7,
       "error": null
     },
     {
       "id": "canton",
       "name": "Arctic Edge Ice Arena \u2013 Canton",
       "source": "ics",
-      "sessions": 5,
+      "sessions": 6,
       "error": null
     },
     {
@@ -80,7 +80,7 @@
       "id": "taylor",
       "name": "Taylor Sportsplex",
       "source": "daysmart",
-      "sessions": 11,
+      "sessions": 14,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "id": "hartland",
       "name": "Hartland Ice House",
       "source": "finnly",
-      "sessions": 15,
+      "sessions": 16,
       "error": null
     },
     {
@@ -122,9 +122,8 @@
       "id": "wyandotte",
       "name": "Yack Arena \u2013 Wyandotte",
       "source": "static_weekly",
-      "sessions": 6,
-      "error": null,
-      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5560 bytes); posted the usual weekly times"
+      "sessions": 0,
+      "error": "UnexpectedAlertPresentException: Alert Text: Cannot determine your current location.\nMessage: unexpected alert open: {Alert text : Cannot determine your current location.}\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x5591eb918eca <unknown>\n#1 0x5591eb11e275 <unknown>\n#2 0x5591eb19bec7 <un"
     },
     {
       "id": "jackson",
@@ -151,7 +150,7 @@
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 19,
+      "sessions": 16,
       "error": null
     },
     {
@@ -179,28 +178,28 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 13,
+      "sessions": 14,
       "error": null
     },
     {
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 5,
+      "sessions": 6,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 20,
+      "sessions": 23,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 15,
+      "sessions": 16,
       "error": null
     },
     {
@@ -214,7 +213,7 @@
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 0,
+      "sessions": 4,
       "error": null
     },
     {
@@ -235,7 +234,7 @@
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 13,
+      "sessions": 15,
       "error": null
     }
   ]
