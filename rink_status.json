@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:44:00Z",
+  "generated_at": "2026-12-20T15:58:45Z",
   "window": [
-    "2026-12-19",
-    "2027-01-01"
+    "2026-12-20",
+    "2027-01-02"
   ],
   "total_sessions": 310,
   "rinks": [
@@ -10,7 +10,7 @@
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 20,
+      "sessions": 19,
       "error": null
     },
     {
@@ -73,14 +73,14 @@
       "id": "westland",
       "name": "Mike Modano Ice Arena \u2013 Westland",
       "source": "ics",
-      "sessions": 3,
+      "sessions": 4,
       "error": null
     },
     {
       "id": "taylor",
       "name": "Taylor Sportsplex",
       "source": "daysmart",
-      "sessions": 14,
+      "sessions": 15,
       "error": null
     },
     {
@@ -115,7 +115,7 @@
       "id": "allen-park",
       "name": "Frank J. Lada Civic Arena \u2013 Allen Park",
       "source": "allen_park",
-      "sessions": 7,
+      "sessions": 6,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Just a moment...', 45317 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5563 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
@@ -179,7 +179,7 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 13,
+      "sessions": 11,
       "error": null
     },
     {
@@ -207,7 +207,7 @@
       "id": "tam-o-shanter",
       "name": "Tam-O-Shanter Ice Rink \u2013 Sylvania, OH",
       "source": "daysmart",
-      "sessions": 10,
+      "sessions": 11,
       "error": null
     },
     {
@@ -228,7 +228,7 @@
       "id": "biggby-east-lansing",
       "name": "Biggby Ice Cube \u2013 East Lansing",
       "source": "ice_finder",
-      "sessions": 7,
+      "sessions": 8,
       "error": null
     },
     {
