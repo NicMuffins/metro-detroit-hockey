@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T20:06:20Z",
+  "generated_at": "2026-12-22T17:53:08Z",
   "window": [
-    "2026-12-21",
-    "2027-01-03"
+    "2026-12-22",
+    "2027-01-04"
   ],
-  "total_sessions": 319,
+  "total_sessions": 312,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
@@ -52,14 +52,14 @@
       "id": "novi",
       "name": "Novi Ice Arena",
       "source": "ice_finder",
-      "sessions": 7,
+      "sessions": 6,
       "error": null
     },
     {
       "id": "canton",
       "name": "Arctic Edge Ice Arena \u2013 Canton",
       "source": "ics",
-      "sessions": 8,
+      "sessions": 7,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "id": "hartland",
       "name": "Hartland Ice House",
       "source": "finnly",
-      "sessions": 16,
+      "sessions": 15,
       "error": null
     },
     {
@@ -124,13 +124,13 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Just a moment...', 45311 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Just a moment...', 45330 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
       "name": "Jackson Optimist Ice Arena \u2013 Jackson",
       "source": "jackson_vision",
-      "sessions": 10,
+      "sessions": 9,
       "error": null
     },
     {
@@ -144,14 +144,14 @@
       "id": "southfield",
       "name": "Southfield Sports Arena",
       "source": "static_weekly",
-      "sessions": 5,
+      "sessions": 4,
       "error": null
     },
     {
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 16,
+      "sessions": 15,
       "error": null
     },
     {
@@ -179,28 +179,28 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 11,
+      "sessions": 10,
       "error": null
     },
     {
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 3,
+      "sessions": 5,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 27,
+      "sessions": 26,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 16,
+      "sessions": 14,
       "error": null
     },
     {
@@ -235,7 +235,7 @@
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 15,
+      "sessions": 16,
       "error": null
     }
   ]
