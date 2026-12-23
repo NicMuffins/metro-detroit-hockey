@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T17:53:08Z",
+  "generated_at": "2026-12-23T17:46:43Z",
   "window": [
-    "2026-12-22",
-    "2027-01-04"
+    "2026-12-23",
+    "2027-01-05"
   ],
-  "total_sessions": 312,
+  "total_sessions": 306,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 18,
+      "sessions": 22,
       "error": null
     },
     {
@@ -59,14 +59,14 @@
       "id": "canton",
       "name": "Arctic Edge Ice Arena \u2013 Canton",
       "source": "ics",
-      "sessions": 7,
+      "sessions": 6,
       "error": null
     },
     {
       "id": "eddie-edgar",
       "name": "Eddie Edgar Ice Arena \u2013 Livonia",
       "source": "eddie_edgar",
-      "sessions": 2,
+      "sessions": 1,
       "error": null
     },
     {
@@ -80,21 +80,21 @@
       "id": "taylor",
       "name": "Taylor Sportsplex",
       "source": "daysmart",
-      "sessions": 15,
+      "sessions": 12,
       "error": null
     },
     {
       "id": "suburban-farmington-hills",
       "name": "Suburban Ice \u2013 Farmington Hills",
       "source": "ice_finder",
-      "sessions": 19,
+      "sessions": 16,
       "error": null
     },
     {
       "id": "hartland",
       "name": "Hartland Ice House",
       "source": "finnly",
-      "sessions": 15,
+      "sessions": 13,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Just a moment...', 45330 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Just a moment...', 45309 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
@@ -179,7 +179,7 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 10,
+      "sessions": 9,
       "error": null
     },
     {
@@ -193,14 +193,14 @@
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 26,
+      "sessions": 23,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 14,
+      "sessions": 12,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 4,
+      "sessions": 6,
       "error": null
     },
     {
@@ -228,14 +228,14 @@
       "id": "biggby-east-lansing",
       "name": "Biggby Ice Cube \u2013 East Lansing",
       "source": "ice_finder",
-      "sessions": 8,
+      "sessions": 9,
       "error": null
     },
     {
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 16,
+      "sessions": 17,
       "error": null
     }
   ]
