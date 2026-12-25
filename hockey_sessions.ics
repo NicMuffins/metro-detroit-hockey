@@ -7,241 +7,11 @@ X-WR-CALNAME:Metro Detroit Hockey Sessions
 X-WR-TIMEZONE:America/Detroit
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-X-WR-CALDESC:Stick & Puck / Drop-In near Ann Arbor MI. Updated 2026-12-24 1
- 7:36 UTC.
-BEGIN:VEVENT
-UID:685153cbfef4bfa8aa4ad985c38e44dc@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T130000Z
-DTEND:20261224T143000Z
-SUMMARY:🏒 Stick & Puck – Trenton
-DESCRIPTION:Senior Sticks & Pucks\nRink: Kennedy Recreation Center – Tren
- ton\n~38 mi from Ann Arbor\nSource: DaySmart\nInfo: https://apps.daysmartr
- ecreation.com/dash/x/#/online/trenton/event-registration\nConfirm with the
-  rink — schedules change.
-LOCATION:Kennedy Recreation Center – Trenton
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
- tration
-END:VEVENT
-BEGIN:VEVENT
-UID:6e81e57c6a291f1982f348b95cabe7b7@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T140000Z
-DTEND:20261224T152000Z
-SUMMARY:🏒 Drop-In – Ann Arbor
-DESCRIPTION:35+ Drop-In Hockey\nRink: Biggby Ice Cube – Ann Arbor\n~3 mi 
- from Ann Arbor\nPrice: $10\nIce: VAR Ann Arbor Ice Cube Varsity Rink\nSour
- ce: Bond Sports\nInfo: https://bondsports.co/org/246/262/schedule\nConfirm
-  with the rink — schedules change.
-LOCATION:Biggby Ice Cube – Ann Arbor
-URL:https://bondsports.co/org/246/262/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:4c56d56d51bdfc11f509e58ee06606d1@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T140000Z
-DTEND:20261224T155000Z
-SUMMARY:🏒 Stick & Puck – Wyandotte
-DESCRIPTION:Sticks & Pucks\nRink: Yack Arena – Wyandotte\n~37 mi from Ann
-  Arbor\nPrice: $5\nRegular weekly time from the rink's website — holiday
- s/cancellations not reflected.\nSource: rink website (weekly schedule)\nIn
- fo: https://www.wyandottemi.gov/Facilities/Facility/Details/Benjamin-F-Yac
- k-Arena-3\nConfirm with the rink — schedules change.
-LOCATION:Yack Arena – Wyandotte
-URL:https://www.wyandottemi.gov/Facilities/Facility/Details/Benjamin-F-Yack
- -Arena-3
-END:VEVENT
-BEGIN:VEVENT
-UID:bdd4d1c3e670c015f3cf9bee19c6a26d@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T141500Z
-DTEND:20261224T153500Z
-SUMMARY:🏒 Stick & Puck – Brighton
-DESCRIPTION:Sticks & Pucks\nRink: Biggby Ice Cube – Brighton\n~22 mi from
-  Ann Arbor\nPrice: $12\nIce: East Rink\nSource: Bond Sports\nInfo: https:/
- /bondsports.co/org/353/386/schedule\nConfirm with the rink — schedules c
- hange.
-LOCATION:Biggby Ice Cube – Brighton
-URL:https://bondsports.co/org/353/386/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:1d1d5fac0e95c1aed910d53e50bd360c@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T143000Z
-DTEND:20261224T160000Z
-SUMMARY:🏒 Drop-In – Trenton
-DESCRIPTION:Senior Drop In\nRink: Kennedy Recreation Center – Trenton\n~3
- 8 mi from Ann Arbor\nSource: DaySmart\nInfo: https://apps.daysmartrecreati
- on.com/dash/x/#/online/trenton/event-registration\nConfirm with the rink 
- — schedules change.
-LOCATION:Kennedy Recreation Center – Trenton
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
- tration
-END:VEVENT
-BEGIN:VEVENT
-UID:460d0631951a72424e67ec91861831f2@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T150000Z
-DTEND:20261224T165000Z
-SUMMARY:🏒 Drop-In – Sylvania\, OH
-DESCRIPTION:Adult Drop In Hockey\nRink: Tam-O-Shanter Ice Rink – Sylvania
- \, OH\n~58 mi from Ann Arbor\nPrice: $10\nSource: DaySmart\nInfo: https://
- apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-registration
- \nConfirm with the rink — schedules change.
-LOCATION:Tam-O-Shanter Ice Rink – Sylvania\, OH
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
- egistration
-END:VEVENT
-BEGIN:VEVENT
-UID:e706ce202dc57341ebf1a31c2f0f7265@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T153000Z
-DTEND:20261224T165000Z
-SUMMARY:🏒 Stick & Puck – Royal Oak
-DESCRIPTION:Sticks & Pucks\nRink: John Lindell Ice Arena – Royal Oak\n~54
-  mi from Ann Arbor\nPrice: S&P $20 · Drop-in $15\nSource: iCal\nInfo: htt
- ps://www.royaloakicearena.com/public-skating\nConfirm with the rink — sc
- hedules change.
-LOCATION:John Lindell Ice Arena – Royal Oak
-URL:https://www.royaloakicearena.com/public-skating
-END:VEVENT
-BEGIN:VEVENT
-UID:32ad3813ba306030936a350f89f026b7@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T160000Z
-DTEND:20261224T172000Z
-SUMMARY:🏒 Stick & Puck – Chelsea
-DESCRIPTION:Sticks and Pucks\nRink: Biggby Ice Cube – Chelsea\n~16 mi fro
- m Ann Arbor\nPrice: $15\nIce: North Rink\nSource: Bond Sports\nInfo: https
- ://bondsports.co/org/474/529/schedule\nConfirm with the rink — schedules
-  change.
-LOCATION:Biggby Ice Cube – Chelsea
-URL:https://bondsports.co/org/474/529/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:beddd76cab8e7e0c2fda94bdb57839dd@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T160000Z
-DTEND:20261224T172000Z
-SUMMARY:🏒 Stick & Puck – Brighton
-DESCRIPTION:Sticks & Pucks\nRink: Biggby Ice Cube – Brighton\n~22 mi from
-  Ann Arbor\nPrice: $12\nIce: East Rink\nSource: Bond Sports\nInfo: https:/
- /bondsports.co/org/353/386/schedule\nConfirm with the rink — schedules c
- hange.
-LOCATION:Biggby Ice Cube – Brighton
-URL:https://bondsports.co/org/353/386/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:e63c4b002a63aea95ccc22e3719d0755@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T170000Z
-DTEND:20261224T182000Z
-SUMMARY:🏒 Stick & Puck – Ann Arbor
-DESCRIPTION:Adult Sticks & Pucks\nRink: Biggby Ice Cube – Ann Arbor\n~3 m
- i from Ann Arbor\nPrice: $10\nIce: VAR Ann Arbor Ice Cube Varsity Rink\nSo
- urce: Bond Sports\nInfo: https://bondsports.co/org/246/262/schedule\nConfi
- rm with the rink — schedules change.
-LOCATION:Biggby Ice Cube – Ann Arbor
-URL:https://bondsports.co/org/246/262/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:0f33ceb50513999dfcb33a083cce2054@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T170000Z
-DTEND:20261224T190000Z
-SUMMARY:🏒 Drop-In – Fenton
-DESCRIPTION:Lunch Time Shinny\nRink: The Barn – Fenton\n~45 mi from Ann A
- rbor\nIce: Ice Rink\nSource: All Star Rec Manager\nInfo: https://allstarre
- cmanager.com/calendar.html?organizationid=11&locationid=54\nConfirm with t
- he rink — schedules change.
-LOCATION:The Barn – Fenton
-URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
- d=54
-END:VEVENT
-BEGIN:VEVENT
-UID:e8f9b2e0dfe57515b7b1aba8b248edf7@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T170000Z
-DTEND:20261224T183000Z
-SUMMARY:🏒 Drop-In – Troy
-DESCRIPTION:Adult Drop-In\nRink: Buffalo Wild Wings Arena – Troy\n~58 mi 
- from Ann Arbor\nPrice: $15\nIce: Rink 2\nSource: Frontline Connect\nInfo: 
- https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1\nCo
- nfirm with the rink — schedules change.
-LOCATION:Buffalo Wild Wings Arena – Troy
-URL:https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1
-END:VEVENT
-BEGIN:VEVENT
-UID:04bd99e21513d3d5d494dd6ae48ff77b@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T173000Z
-DTEND:20261224T185000Z
-SUMMARY:🏒 Stick & Puck – Chelsea
-DESCRIPTION:Sticks and Pucks\nRink: Biggby Ice Cube – Chelsea\n~16 mi fro
- m Ann Arbor\nPrice: $15\nIce: North Rink\nSource: Bond Sports\nInfo: https
- ://bondsports.co/org/474/529/schedule\nConfirm with the rink — schedules
-  change.
-LOCATION:Biggby Ice Cube – Chelsea
-URL:https://bondsports.co/org/474/529/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:153864fb552cdf1cca25cb8b431111a8@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T184500Z
-DTEND:20261224T194500Z
-SUMMARY:🏒 Stick & Puck – Troy
-DESCRIPTION:Sticks N Pucks\nRink: Buffalo Wild Wings Arena – Troy\n~58 mi
-  from Ann Arbor\nPrice: $15\nIce: Rink 3\nSource: Frontline Connect\nInfo:
-  https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1\nC
- onfirm with the rink — schedules change.
-LOCATION:Buffalo Wild Wings Arena – Troy
-URL:https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1
-END:VEVENT
-BEGIN:VEVENT
-UID:65c7dadb076ffb1b455709c1691dd427@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261224T200000Z
-DTEND:20261224T213000Z
-SUMMARY:🏒 Stick & Puck – Fenton
-DESCRIPTION:Stick & Puck\nRink: The Barn – Fenton\n~45 mi from Ann Arbor\
- nIce: Ice Rink\nSource: All Star Rec Manager\nInfo: https://allstarrecmana
- ger.com/calendar.html?organizationid=11&locationid=54\nConfirm with the ri
- nk — schedules change.
-LOCATION:The Barn – Fenton
-URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
- d=54
-END:VEVENT
-BEGIN:VEVENT
-UID:c348620d44c8faab510f6cfb28c320d0@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261225T031000Z
-DTEND:20261225T043000Z
-SUMMARY:🏒 Drop-In – Plymouth
-DESCRIPTION:Adult Drop-In Hockey (Ed's Hockey)\nRink: USA Hockey Arena – 
- Plymouth\n~22 mi from Ann Arbor\nRegular weekly time from the rink's websi
- te — holidays/cancellations not reflected.\nSource: rink website (weekly
-  schedule)\nInfo: https://www.usahockeyarena.com/page/show/1816981-adult-h
- ockey-at-the-usa-hockey-arena\nConfirm with the rink — schedules change.
-LOCATION:USA Hockey Arena – Plymouth
-URL:https://www.usahockeyarena.com/page/show/1816981-adult-hockey-at-the-us
- a-hockey-arena
-END:VEVENT
-BEGIN:VEVENT
-UID:9ad45d17b45067780a72c50bafc9c423@mdh
-DTSTAMP:20261224T173602Z
-DTSTART:20261225T170000Z
-DTEND:20261225T182000Z
-SUMMARY:🏒 Stick & Puck – Farmington Hills
-DESCRIPTION:Stick And Puck\nRink: Suburban Ice – Farmington Hills\n~32 mi
-  from Ann Arbor\nPrice: $15.00\nSource: ice-finder.com\nInfo: https://www.
- suburbanicefarmingtonhills.com/public-skating\nConfirm with the rink — s
- chedules change.
-LOCATION:Suburban Ice – Farmington Hills
-URL:https://www.suburbanicefarmingtonhills.com/public-skating
-END:VEVENT
+X-WR-CALDESC:Stick & Puck / Drop-In near Ann Arbor MI. Updated 2026-12-25 1
+ 7:31 UTC.
 BEGIN:VEVENT
 UID:7ecebe66122fecb45acb186d5747cb9b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261225T200000Z
 DTEND:20261225T210500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -255,7 +25,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:7091831d6542c0f6b1ddc39f90982c38@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261225T214500Z
 DTEND:20261225T225000Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -269,7 +39,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:ebe91eff0419b285b1c2b770a09b116e@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T124500Z
 DTEND:20261226T140500Z
 SUMMARY:🏒 Drop-In – Ann Arbor
@@ -282,7 +52,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:18fd746e5d6d319e644d58ec15a0faa1@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T143000Z
 DTEND:20261226T155000Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -295,7 +65,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f12451abbf859ae880434f3fcad3ecde@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T143000Z
 DTEND:20261226T160000Z
 SUMMARY:🏒 Stick & Puck – Fraser
@@ -307,7 +77,7 @@ URL:https://bigboyarena.ezfacility.com/Sessions
 END:VEVENT
 BEGIN:VEVENT
 UID:4784112bf46640771316ec7a843bd6fe@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T144500Z
 DTEND:20261226T160500Z
 SUMMARY:🏒 Stick & Puck – Royal Oak
@@ -320,7 +90,7 @@ URL:https://www.royaloakicearena.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:8d11a88472c5184ca71421b00a68c42a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T150000Z
 DTEND:20261226T162000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -333,7 +103,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:4b95c09a9bb7a3fa254ae91a20646e52@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T154500Z
 DTEND:20261226T170000Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -347,7 +117,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:0393b515587e76369dc9b303fb3dcdc0@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T160000Z
 DTEND:20261226T165000Z
 SUMMARY:🏒 Stick & Puck – Westland
@@ -360,7 +130,7 @@ URL:https://cityofwestland.com/590/Mike-Modano-Ice-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:a98f12659a95a01b92b44ef17272e5b1@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T163000Z
 DTEND:20261226T180000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -373,7 +143,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:2c88ddcdd65f7af0598686e355015ea0@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T170000Z
 DTEND:20261226T182000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -386,7 +156,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:db0c0ad99a345b86c10c22f8cdad3bd1@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T170000Z
 DTEND:20261226T185000Z
 SUMMARY:🏒 Drop-In – Toledo\, OH
@@ -398,7 +168,7 @@ URL:https://ottawaparkrink.com/drop-in-hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:23e033e34f4ba83626d6271a2a708531@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T170000Z
 DTEND:20261226T183000Z
 SUMMARY:🏒 Stick & Puck – Fraser
@@ -410,7 +180,7 @@ URL:https://bigboyarena.ezfacility.com/Sessions
 END:VEVENT
 BEGIN:VEVENT
 UID:f1adafbe4104dd35f436cf1ac5d3ee9b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T180000Z
 DTEND:20261226T192000Z
 SUMMARY:🏒 Stick & Puck – Jackson
@@ -423,7 +193,7 @@ URL:https://www.optimisticearena.com/stick-and-puck/
 END:VEVENT
 BEGIN:VEVENT
 UID:809a92e34fc77e66e4d9c6884ac64fef@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T180000Z
 DTEND:20261226T192000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -436,7 +206,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:28f68f1b1c0775d731c1ccf3b7a2b4ae@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T180000Z
 DTEND:20261226T195000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -450,7 +220,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5eb32b8683828957d6f42863866f72@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T200000Z
 DTEND:20261226T213000Z
 SUMMARY:🏒 Stick & Puck – Fraser
@@ -462,7 +232,7 @@ URL:https://bigboyarena.ezfacility.com/Sessions
 END:VEVENT
 BEGIN:VEVENT
 UID:a526824983ce54b7665ef3f2d7d8855f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T203000Z
 DTEND:20261226T213500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -476,7 +246,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:f1b9f54e12cc0d466d31d85220b5aae5@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T211500Z
 DTEND:20261226T223000Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -490,7 +260,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:21836454c2f3a66b24e6d2dfbfdce042@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T213000Z
 DTEND:20261226T225000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -503,7 +273,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:c3cece751e02c41ebe39e73b71da4e45@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T220000Z
 DTEND:20261226T225000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -515,7 +285,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:48a3fcbe64898d6332e862123dbc89dd@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T224500Z
 DTEND:20261227T000500Z
 SUMMARY:🏒 Drop-In – Ann Arbor
@@ -528,7 +298,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:3a736c2ff7de942d2f4bccc38d2f10d3@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261226T230000Z
 DTEND:20261227T002000Z
 SUMMARY:🏒 Stick & Puck – Jackson
@@ -541,7 +311,7 @@ URL:https://www.optimisticearena.com/stick-and-puck/
 END:VEVENT
 BEGIN:VEVENT
 UID:75e5c8343e7c1183fd3280f5707fc76c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T001500Z
 DTEND:20261227T013500Z
 SUMMARY:🏒 Drop-In – Chelsea
@@ -554,7 +324,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:e695148cb5a3675ebd9e84d793fc820c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T003000Z
 DTEND:20261227T013000Z
 SUMMARY:🏒 Stick & Puck – Troy
@@ -567,7 +337,7 @@ URL:https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1
 END:VEVENT
 BEGIN:VEVENT
 UID:607652a9695c2d6c61b3fd5b967cf637@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T021500Z
 DTEND:20261227T032000Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -581,7 +351,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:d0be333b36e1d33d92ef8c51229f5ef5@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T133000Z
 DTEND:20261227T150000Z
 SUMMARY:🏒 Drop-In – Trenton
@@ -595,7 +365,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:1f71a6d9b15dc1489a7a1928b10cb13c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T134500Z
 DTEND:20261227T150500Z
 SUMMARY:🏒 Drop-In – Chelsea
@@ -608,7 +378,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:ce7e85027e489e173e4d4ca5bc9212e2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T143000Z
 DTEND:20261227T155000Z
 SUMMARY:🏒 Stick & Puck – Novi Ice Arena
@@ -620,7 +390,7 @@ URL:https://www.noviicearena.com/public-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:aa2f8c661e05099d4ffa6a69ab4de383@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T144500Z
 DTEND:20261227T160500Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -633,7 +403,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:80a0ad2be3a378893aaea49c6c11f719@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T150000Z
 DTEND:20261227T162000Z
 SUMMARY:🏒 Stick & Puck – Royal Oak
@@ -646,7 +416,7 @@ URL:https://www.royaloakicearena.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b2863dcaa93f12667b3567560f7070aa@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T163000Z
 DTEND:20261227T175000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -659,7 +429,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:c0c8d776acde7a09c514658d177b9e5c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T170000Z
 DTEND:20261227T182000Z
 SUMMARY:🏒 Drop-In – Jackson
@@ -672,7 +442,7 @@ URL:https://www.optimisticearena.com/stick-and-puck/
 END:VEVENT
 BEGIN:VEVENT
 UID:b961ec1be5556305ccd9f2f251a1814d@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T170000Z
 DTEND:20261227T182000Z
 SUMMARY:🏒 Stick & Puck – Southfield Sports Arena
@@ -687,7 +457,7 @@ URL:https://www.cityofsouthfield.com/sites/default/files/2026-08/Fall26Web_
 END:VEVENT
 BEGIN:VEVENT
 UID:7088d7f0a1ed0a2ae96b69a61c8205f7@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T170000Z
 DTEND:20261227T182000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -700,7 +470,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:6def7cdfc4015befb1def1983e94496b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T173000Z
 DTEND:20261227T185000Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -714,7 +484,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:95017b6f678e630fe0d63474261440b2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T173000Z
 DTEND:20261227T185000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -726,7 +496,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:d3dc7d809287b155994bb8a296579070@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T183000Z
 DTEND:20261227T195000Z
 SUMMARY:🏒 Stick & Puck – Jackson
@@ -739,7 +509,7 @@ URL:https://www.optimisticearena.com/stick-and-puck/
 END:VEVENT
 BEGIN:VEVENT
 UID:13342a52fd6197cdb3a52083e37cb54b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T190000Z
 DTEND:20261227T202000Z
 SUMMARY:🏒 Stick & Puck – Novi Ice Arena
@@ -751,7 +521,7 @@ URL:https://www.noviicearena.com/public-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f144c067cd5a8cc6ee11346a05f6c4c2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T210000Z
 DTEND:20261227T222000Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -764,7 +534,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:3ba4d0aa2ec7e5955abe21b73814c6a9@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T210000Z
 DTEND:20261227T222000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -777,7 +547,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:d19266cce0faff8d59a03985ca4a406a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T210000Z
 DTEND:20261227T225000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -791,7 +561,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:06f094646c788b4b287ed18334abe168@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T213000Z
 DTEND:20261227T225000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -804,7 +574,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:8d35dbc62d97b27140d8221c42fd25ac@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261227T220000Z
 DTEND:20261227T232000Z
 SUMMARY:🏒 Stick & Puck – Novi Ice Arena
@@ -816,7 +586,7 @@ URL:https://www.noviicearena.com/public-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:8e47446ad7207ce0063bd685704464f1@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T134500Z
 DTEND:20261228T145000Z
 SUMMARY:🏒 Drop-In – Flint
@@ -828,7 +598,7 @@ URL:https://www.810sportscomplex.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:72f04b24db96970e6e67b52d134fd20b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T140000Z
 DTEND:20261228T152000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -841,7 +611,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:cca0bcfcf78484f2e268323af9bd281b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T140000Z
 DTEND:20261228T153000Z
 SUMMARY:🏒 Drop-In – Trenton
@@ -855,7 +625,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:c6debcae832a1ee37180d1f07d6c4673@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T140000Z
 DTEND:20261228T152000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -867,7 +637,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:95874368b38c536da9af329dd88ecb29@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T150000Z
 DTEND:20261228T162000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -880,7 +650,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f25182be8198ad0ccfdfb290d55bf27c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T150000Z
 DTEND:20261228T165000Z
 SUMMARY:🏒 Stick & Puck – Taylor Sportsplex
@@ -892,7 +662,7 @@ URL:https://www.cityoftaylor.com/1472/Stick-Puck
 END:VEVENT
 BEGIN:VEVENT
 UID:132b47ac28335bca44591198b602f078@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T150000Z
 DTEND:20261228T163000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -905,7 +675,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:28a749d2a3d3d1cb9a27471b36a52017@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T153000Z
 DTEND:20261228T165000Z
 SUMMARY:🏒 Stick & Puck – Southfield Sports Arena
@@ -920,7 +690,7 @@ URL:https://www.cityofsouthfield.com/sites/default/files/2026-08/Fall26Web_
 END:VEVENT
 BEGIN:VEVENT
 UID:af8663208d5dabc53e295b090beae814@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T160000Z
 DTEND:20261228T172000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -933,7 +703,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:9c323961ba38e6708ef3f9b7476ab7fe@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T163000Z
 DTEND:20261228T175000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -946,7 +716,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6a80647c3d61d95665281a01a72f20ff@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T163000Z
 DTEND:20261228T175000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -959,7 +729,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:56bc5c5de3e3ce01f3173fe7e8b25403@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T163000Z
 DTEND:20261228T175000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Rochester
@@ -971,7 +741,7 @@ URL:https://www.suburbanicerochester.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c4e9c7f5d46c21107f2fa48e6a851dd2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T163000Z
 DTEND:20261228T175000Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -985,7 +755,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:88c3fcc8661047bfb1591011073bb000@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T164500Z
 DTEND:20261228T180500Z
 SUMMARY:🏒 Stick & Puck – Novi Ice Arena
@@ -997,7 +767,7 @@ URL:https://www.noviicearena.com/public-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:65662aabccc52f8436219f90c191d79c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T170000Z
 DTEND:20261228T182000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -1010,7 +780,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:d5a8e96d63443f9d8c7a41bc2ba2e012@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T170000Z
 DTEND:20261228T190000Z
 SUMMARY:🏒 Drop-In – Taylor Sportsplex
@@ -1022,7 +792,7 @@ URL:https://www.cityoftaylor.com/1472/Stick-Puck
 END:VEVENT
 BEGIN:VEVENT
 UID:faf294b64744d67b5dc552a96cf22f09@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T170000Z
 DTEND:20261228T185000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -1036,7 +806,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:c4ff719683e1d89be8b43694120ba4ad@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T170000Z
 DTEND:20261228T182000Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -1050,7 +820,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:563190d84ff848f1ed20cdeaec2a9ea2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T170000Z
 DTEND:20261228T182000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -1062,7 +832,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:742a4825d8ae3376b597faf20d9fc7b9@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T173000Z
 DTEND:20261228T185000Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -1075,7 +845,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:c620a44c8373abf304cc1b6a05350cbc@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T173000Z
 DTEND:20261228T185000Z
 SUMMARY:🏒 Stick & Puck – Royal Oak
@@ -1088,7 +858,7 @@ URL:https://www.royaloakicearena.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:db7051d430aed8521dd2277e56a48274@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T180000Z
 DTEND:20261228T192000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -1101,7 +871,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:9c0a4043bb9517555ddadce301e5be94@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T180000Z
 DTEND:20261228T192000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -1114,7 +884,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:895a58909058fb8103b540b44a837983@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T180000Z
 DTEND:20261228T192000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -1126,7 +896,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:cf2530946f215355a32351018069d15c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T180000Z
 DTEND:20261228T190500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -1140,7 +910,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:3d30ebcfc1ca8a4d45d1bd7613ababa7@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T180000Z
 DTEND:20261228T190500Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -1152,7 +922,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ba804ea196ea19cca6ed58b72e493b4d@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T183000Z
 DTEND:20261228T203000Z
 SUMMARY:🏒 Stick & Puck – Allen Park
@@ -1165,7 +935,7 @@ URL:https://cityofallenpark.org/calendar.php
 END:VEVENT
 BEGIN:VEVENT
 UID:dafe73d89ffe8ad58f9f280f38a8123b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T190000Z
 DTEND:20261228T202000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -1178,7 +948,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:6061733f41864db38a5a69328bb73286@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T191500Z
 DTEND:20261228T203500Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -1190,7 +960,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4301dd0d7e12d1ed18dc0a4a40a64338@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T193000Z
 DTEND:20261228T205000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -1202,7 +972,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:8b7d923577ff67946e0d46c600dc58c8@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T200000Z
 DTEND:20261228T212000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -1215,7 +985,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:76c0258d37691414e1bfe24a9fbb97d1@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T213000Z
 DTEND:20261228T222000Z
 SUMMARY:🏒 Stick & Puck – Canton
@@ -1228,7 +998,7 @@ URL:https://www.arcticarenas.com/page/show/3414762-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:5f05b5edcc58cf159896ea28e7ce5dd4@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T213000Z
 DTEND:20261228T225000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -1241,7 +1011,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:04d1e3fb0495cc3d13ef2e8b6fd3cfb9@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T223000Z
 DTEND:20261228T232000Z
 SUMMARY:🏒 Stick & Puck – Westland
@@ -1254,7 +1024,7 @@ URL:https://cityofwestland.com/590/Mike-Modano-Ice-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:8e2a7ac01d4400580266a40f0255b644@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T223000Z
 DTEND:20261228T235000Z
 SUMMARY:🏒 Stick & Puck – Jackson
@@ -1267,7 +1037,7 @@ URL:https://www.optimisticearena.com/stick-and-puck/
 END:VEVENT
 BEGIN:VEVENT
 UID:2666699f170758f0566d7eec48972b1b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261228T224500Z
 DTEND:20261229T000500Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -1281,7 +1051,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:853a24cc097fd142d1212c0468ada6ee@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T013000Z
 DTEND:20261229T023500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -1295,7 +1065,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:61159858b31406534da853469e9ee1c8@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T014500Z
 DTEND:20261229T030500Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -1308,7 +1078,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:e77ecf7bd39aaaf94d2d3ce971ba456f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T113000Z
 DTEND:20261229T125000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Rochester
@@ -1320,7 +1090,7 @@ URL:https://www.suburbanicerochester.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c33488f2322b0b01d64a42fec4650c8f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T140000Z
 DTEND:20261229T152000Z
 SUMMARY:🏒 Drop-In – Ann Arbor
@@ -1333,7 +1103,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:10b4a5be0f6e512478e8e70c78faf79b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T140000Z
 DTEND:20261229T155000Z
 SUMMARY:🏒 Stick & Puck – Wyandotte
@@ -1348,7 +1118,7 @@ URL:https://www.wyandottemi.gov/Facilities/Facility/Details/Benjamin-F-Yack
 END:VEVENT
 BEGIN:VEVENT
 UID:6ee7b86114dec4c5ad0bb69dc038db5b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T140000Z
 DTEND:20261229T152000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -1360,7 +1130,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9cf808662784e332e4df30bf6dcd4154@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T143000Z
 DTEND:20261229T155000Z
 SUMMARY:🏒 Stick & Puck – Royal Oak
@@ -1373,7 +1143,7 @@ URL:https://www.royaloakicearena.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:818f6a361b400ac6aee33fc531000b6a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T150000Z
 DTEND:20261229T162000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -1386,7 +1156,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:48fd0734e795ef87fb0b909198758b02@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T150000Z
 DTEND:20261229T162000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -1399,7 +1169,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:3fe1b3e0094db190dc26e0b8be7e227f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T150000Z
 DTEND:20261229T165000Z
 SUMMARY:🏒 Stick & Puck – Taylor Sportsplex
@@ -1411,7 +1181,7 @@ URL:https://www.cityoftaylor.com/1472/Stick-Puck
 END:VEVENT
 BEGIN:VEVENT
 UID:b3e217c15fbdb26876a55796b71e6cdc@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T150000Z
 DTEND:20261229T163000Z
 SUMMARY:🏒 Stick & Puck – Trenton
@@ -1425,7 +1195,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:6d07a01bde1804c0a843f5aa405b69bb@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T150000Z
 DTEND:20261229T163000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -1438,7 +1208,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:afaeef84959cadbf6a9df7ba97f85872@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T153000Z
 DTEND:20261229T165000Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -1451,7 +1221,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:02163dec6a0e66dccb5550a404fd84f3@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T163000Z
 DTEND:20261229T175000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -1463,7 +1233,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:9f8f92fb518a7d6f9d155f08667a6e03@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T163000Z
 DTEND:20261229T180000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -1476,7 +1246,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:062348a41a3b82528279d1f427518591@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T164500Z
 DTEND:20261229T180500Z
 SUMMARY:🏒 Stick & Puck – Novi Ice Arena
@@ -1488,7 +1258,7 @@ URL:https://www.noviicearena.com/public-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:07397986fa40ef88ac95924202ce98e8@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T164500Z
 DTEND:20261229T181500Z
 SUMMARY:🏒 Stick & Puck – Livonia
@@ -1500,7 +1270,7 @@ URL:https://www.eddieedgar.org/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:0148623a2b7260b05f93da11c9eb2a82@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T170000Z
 DTEND:20261229T182000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -1513,7 +1283,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f5062b570ea40b4a6ff38a714dd72749@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T170000Z
 DTEND:20261229T190000Z
 SUMMARY:🏒 Drop-In – Taylor Sportsplex
@@ -1525,7 +1295,7 @@ URL:https://www.cityoftaylor.com/1472/Stick-Puck
 END:VEVENT
 BEGIN:VEVENT
 UID:4bfe4596751d4f79ba199f6472e9361d@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T170000Z
 DTEND:20261229T185000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -1539,7 +1309,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:19d14453cf5dbf7cabe81de3c16ecbdf@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T170000Z
 DTEND:20261229T182000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Rochester
@@ -1551,7 +1321,7 @@ URL:https://www.suburbanicerochester.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:27f51a015fa02011dd5275c5b657e27f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T170000Z
 DTEND:20261229T182000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -1563,7 +1333,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4bbf7138ab465adb6b6a6c43a908b598@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T180000Z
 DTEND:20261229T192000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -1575,7 +1345,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:d8f46f41db3b1e5514b0d6d7572a2e63@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T183000Z
 DTEND:20261229T195000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -1588,7 +1358,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:42ea77bade6db5f0a75cfcdf18a11933@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T183000Z
 DTEND:20261229T203000Z
 SUMMARY:🏒 Stick & Puck – Allen Park
@@ -1601,7 +1371,7 @@ URL:https://cityofallenpark.org/calendar.php
 END:VEVENT
 BEGIN:VEVENT
 UID:95964104f4af25bc8062ef7ee1b07742@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T190000Z
 DTEND:20261229T202000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -1614,7 +1384,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:8435a9e183e4a45320cc4ddc76c77bc7@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T191500Z
 DTEND:20261229T203500Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -1626,7 +1396,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e6c68d50101720575d4630dba465de28@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T193000Z
 DTEND:20261229T205000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -1639,7 +1409,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4029c2bb0b317beed644fcddc380ce3b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T193000Z
 DTEND:20261229T205000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -1651,7 +1421,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:e4d3d577fb98a43229bb0525fd4c91d1@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T193000Z
 DTEND:20261229T203500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -1665,7 +1435,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:fa9257dd30a453fb377207e4fe20a19a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T210000Z
 DTEND:20261229T222000Z
 SUMMARY:🏒 Stick & Puck – Jackson
@@ -1678,7 +1448,7 @@ URL:https://www.optimisticearena.com/stick-and-puck/
 END:VEVENT
 BEGIN:VEVENT
 UID:99b564f429a42b615c5d0c634c2b1ebe@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T213000Z
 DTEND:20261229T222000Z
 SUMMARY:🏒 Stick & Puck – Canton
@@ -1691,7 +1461,7 @@ URL:https://www.arcticarenas.com/page/show/3414762-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:38d569438676f5fbeabadba5960eb2a6@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T221500Z
 DTEND:20261229T233500Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -1704,7 +1474,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:3c2377c778946ec4b2c9964635a62193@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261229T223000Z
 DTEND:20261229T235000Z
 SUMMARY:🏒 Stick & Puck – Jackson
@@ -1717,7 +1487,7 @@ URL:https://www.optimisticearena.com/stick-and-puck/
 END:VEVENT
 BEGIN:VEVENT
 UID:1abb144f663905ba891b08758139ee99@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T013000Z
 DTEND:20261230T025000Z
 SUMMARY:🏒 Drop-In – Chelsea
@@ -1730,7 +1500,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:dcb7ad0f4be336a1341347db59438dc3@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T020000Z
 DTEND:20261230T030500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -1744,7 +1514,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:b972fdb2aea1781db7af4f2aac8bcd2f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T031000Z
 DTEND:20261230T043000Z
 SUMMARY:🏒 Drop-In – Plymouth
@@ -1759,7 +1529,7 @@ URL:https://www.usahockeyarena.com/page/show/1816981-adult-hockey-at-the-us
 END:VEVENT
 BEGIN:VEVENT
 UID:b25c6d4c06ab53f3fa3988121ec1aa1c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T110000Z
 DTEND:20261230T123000Z
 SUMMARY:🏒 Drop-In – Troy
@@ -1772,7 +1542,7 @@ URL:https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1
 END:VEVENT
 BEGIN:VEVENT
 UID:01763135048d45ab119d3ae7a45d2a5f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T134500Z
 DTEND:20261230T145000Z
 SUMMARY:🏒 Drop-In – Flint
@@ -1784,7 +1554,7 @@ URL:https://www.810sportscomplex.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:7beecb2cc85fe4b54dbf0a65f4a7f94f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T140000Z
 DTEND:20261230T155000Z
 SUMMARY:🏒 Stick & Puck – Wyandotte
@@ -1799,7 +1569,7 @@ URL:https://www.wyandottemi.gov/Facilities/Facility/Details/Benjamin-F-Yack
 END:VEVENT
 BEGIN:VEVENT
 UID:c3aa6f8eefdc2049193850d1f396106c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T140000Z
 DTEND:20261230T153000Z
 SUMMARY:🏒 Drop-In – Trenton
@@ -1813,7 +1583,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:5e56eaebe44a8ffe75473edb97e42bae@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T140000Z
 DTEND:20261230T152000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -1825,7 +1595,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:93b95e56cffb937fb7c5147c8b59abc2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T143000Z
 DTEND:20261230T155000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -1838,7 +1608,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:cc7cc2c686837d49483d53ce045aad96@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T143000Z
 DTEND:20261230T155000Z
 SUMMARY:🏒 Stick & Puck – Royal Oak
@@ -1851,7 +1621,7 @@ URL:https://www.royaloakicearena.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:53a8d0df42e8db04bab6e3171e5fbfd2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T150000Z
 DTEND:20261230T162000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -1864,7 +1634,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:521700c26fc391f5c309664fa5e7c9b4@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T150000Z
 DTEND:20261230T165000Z
 SUMMARY:🏒 Stick & Puck – Taylor Sportsplex
@@ -1876,7 +1646,7 @@ URL:https://www.cityoftaylor.com/1472/Stick-Puck
 END:VEVENT
 BEGIN:VEVENT
 UID:3591fad8eff67969823e02f9ca465936@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T150000Z
 DTEND:20261230T163000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -1889,7 +1659,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:15cea12a601326b21ae2640874415dad@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T153000Z
 DTEND:20261230T165000Z
 SUMMARY:🏒 Stick & Puck – Southfield Sports Arena
@@ -1904,7 +1674,7 @@ URL:https://www.cityofsouthfield.com/sites/default/files/2026-08/Fall26Web_
 END:VEVENT
 BEGIN:VEVENT
 UID:c300b83ed705ac3073df7d42224f1444@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T160000Z
 DTEND:20261230T172000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -1916,7 +1686,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:f6884e22daa80b0410fea95941deb13a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T163000Z
 DTEND:20261230T175000Z
 SUMMARY:🏒 Stick & Puck – Novi Ice Arena
@@ -1928,7 +1698,7 @@ URL:https://www.noviicearena.com/public-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:7318721553b90903f088162f5aeb1b35@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T163000Z
 DTEND:20261230T175000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -1941,7 +1711,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:08ac47c89bd3bd4b7555c6b2c5fc3bc7@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T163000Z
 DTEND:20261230T175000Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -1955,7 +1725,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:1ed493f5b6a87944952a28aa4c9369f3@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T163000Z
 DTEND:20261230T175000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Rochester
@@ -1967,7 +1737,7 @@ URL:https://www.suburbanicerochester.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b682f3186be902e5dc4468e2a1023faf@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T163000Z
 DTEND:20261230T175000Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -1981,7 +1751,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:2a0955e4aed03fe02390c51872c8e83b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T170000Z
 DTEND:20261230T182000Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -1994,7 +1764,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:d1f7b0dceab4515e81cbd9d319e94966@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T170000Z
 DTEND:20261230T182000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -2007,7 +1777,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a73e116b0e6c6e970c565ef6384f87d4@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T170000Z
 DTEND:20261230T190000Z
 SUMMARY:🏒 Drop-In – Taylor Sportsplex
@@ -2019,7 +1789,7 @@ URL:https://www.cityoftaylor.com/1472/Stick-Puck
 END:VEVENT
 BEGIN:VEVENT
 UID:dde157abc11ccb04bf220c347848c8d5@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T170000Z
 DTEND:20261230T182000Z
 SUMMARY:🏒 Stick & Puck – Southgate Civic Arena
@@ -2031,7 +1801,7 @@ URL:https://www.southgatemi.gov/departments/parks_recreation/index.php
 END:VEVENT
 BEGIN:VEVENT
 UID:717209b7f3c77e2adaf86e0a8ba0c410@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T170000Z
 DTEND:20261230T183000Z
 SUMMARY:🏒 Drop-In – Troy
@@ -2044,7 +1814,7 @@ URL:https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1
 END:VEVENT
 BEGIN:VEVENT
 UID:1a8f0181bc90d3a47ba8277e24b41712@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T170000Z
 DTEND:20261230T185000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -2058,7 +1828,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:3fda25152129197e8517f4cca62ac1ad@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T170000Z
 DTEND:20261230T182000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -2070,7 +1840,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:acd950f41c457acc12790ebf45dfea91@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T171500Z
 DTEND:20261230T183500Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -2083,7 +1853,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:b97e4ab9d4378b8a97bdd7cb3381200a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T172000Z
 DTEND:20261230T184000Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -2097,7 +1867,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:f7188c19a491f1344411ee91e104d7cb@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T173000Z
 DTEND:20261230T185000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -2109,7 +1879,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:ce49cc57c6d978eb69211dc0cb14e2f3@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T173000Z
 DTEND:20261230T185000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -2121,7 +1891,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:cb1295f1e14c0b9113c0dc4cd713bba4@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T180000Z
 DTEND:20261230T192000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -2134,7 +1904,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:cd047d235ca96512906922f11f31b2df@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T190000Z
 DTEND:20261230T202000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -2147,7 +1917,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:4899d9255113000837c5dd814502a09a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T190000Z
 DTEND:20261230T202000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -2160,7 +1930,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:931938b4d201f2de9b98c00a9619c0a5@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T190000Z
 DTEND:20261230T202000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -2173,7 +1943,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ae1a87464c0cf9b40d41b4f48c7f8f33@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T190000Z
 DTEND:20261230T202000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -2185,7 +1955,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:165afa30245c929d83bd88a7e7d9c10f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T193000Z
 DTEND:20261230T205000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -2198,7 +1968,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4e0497690cf60d972df4841f101e7d81@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T193000Z
 DTEND:20261230T203000Z
 SUMMARY:🏒 Stick & Puck – Troy
@@ -2211,7 +1981,7 @@ URL:https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1
 END:VEVENT
 BEGIN:VEVENT
 UID:21ce908daa94c25aea0dfa1e2e3d8bb6@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T200000Z
 DTEND:20261230T205000Z
 SUMMARY:🏒 Drop-In – Burton
@@ -2225,7 +1995,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:fd3d2c6febcc53bcf04b073a8a96921f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T203000Z
 DTEND:20261230T223000Z
 SUMMARY:🏒 Stick & Puck – Allen Park
@@ -2238,7 +2008,7 @@ URL:https://cityofallenpark.org/calendar.php
 END:VEVENT
 BEGIN:VEVENT
 UID:86633a02fcdbcb001b1ef08d38667d8e@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T210000Z
 DTEND:20261230T222000Z
 SUMMARY:🏒 Stick & Puck – Royal Oak
@@ -2251,7 +2021,7 @@ URL:https://www.royaloakicearena.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ff1f32ebdef070d4cca1ecc4805f59@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T210000Z
 DTEND:20261230T220500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -2265,7 +2035,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:a29e07904e559933a4087409aefa7f83@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T213000Z
 DTEND:20261230T222000Z
 SUMMARY:🏒 Stick & Puck – Canton
@@ -2278,7 +2048,7 @@ URL:https://www.arcticarenas.com/page/show/3414762-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:8c2523cf62e949f5dfb41783dd465bbb@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T223000Z
 DTEND:20261230T235000Z
 SUMMARY:🏒 Stick & Puck – Jackson
@@ -2291,7 +2061,7 @@ URL:https://www.optimisticearena.com/stick-and-puck/
 END:VEVENT
 BEGIN:VEVENT
 UID:71871ef228562bbdd336ef7094caa7ef@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261230T224000Z
 DTEND:20261231T000000Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -2305,7 +2075,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:62024f65a6a1d456006d2c5cc01b4eee@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T003000Z
 DTEND:20261231T015000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -2317,7 +2087,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:df71cb0f8e9bae1e609a9d44fd73d8b6@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T013000Z
 DTEND:20261231T025000Z
 SUMMARY:🏒 Drop-In – Ann Arbor
@@ -2330,7 +2100,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a882c93e939632aeee19f8e0f7b5b510@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T020000Z
 DTEND:20261231T032000Z
 SUMMARY:🏒 Drop-In – Taylor Sportsplex
@@ -2342,7 +2112,7 @@ URL:https://www.cityoftaylor.com/1472/Stick-Puck
 END:VEVENT
 BEGIN:VEVENT
 UID:0e15afbdda286dfc5efb08551bc571e2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T020000Z
 DTEND:20261231T030500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -2356,7 +2126,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:9aefda8a65ef7df1187db94bbb695721@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T031500Z
 DTEND:20261231T043500Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -2368,7 +2138,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:541da0f1475bc430310bc025828a0248@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T130000Z
 DTEND:20261231T143000Z
 SUMMARY:🏒 Stick & Puck – Trenton
@@ -2382,7 +2152,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:c9e90462b026711549f5e8e32e968bc7@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T140000Z
 DTEND:20261231T152000Z
 SUMMARY:🏒 Drop-In – Ann Arbor
@@ -2395,7 +2165,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:ec5341a52150256e0f8f9e10c993e68c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T140000Z
 DTEND:20261231T155000Z
 SUMMARY:🏒 Stick & Puck – Wyandotte
@@ -2410,7 +2180,7 @@ URL:https://www.wyandottemi.gov/Facilities/Facility/Details/Benjamin-F-Yack
 END:VEVENT
 BEGIN:VEVENT
 UID:1452418809d61322e486407984a15e83@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T140000Z
 DTEND:20261231T152000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -2422,7 +2192,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:d5f2df033d7f291b534e5320c2098580@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T143000Z
 DTEND:20261231T160000Z
 SUMMARY:🏒 Drop-In – Trenton
@@ -2436,7 +2206,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:df4a8bd181f658c5dbc251e654aecd2d@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T143000Z
 DTEND:20261231T155000Z
 SUMMARY:🏒 Stick & Puck – Royal Oak
@@ -2449,7 +2219,7 @@ URL:https://www.royaloakicearena.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:49354fee77e2d4135e4040610ee5f790@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T150000Z
 DTEND:20261231T162000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -2462,7 +2232,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:ad9aea2beb4a1612dd57a26d7e90a0f8@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T153000Z
 DTEND:20261231T165000Z
 SUMMARY:🏒 Stick & Puck – Farmington Hills
@@ -2475,7 +2245,7 @@ URL:https://www.suburbanicefarmingtonhills.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e21762184563d2244c0ae2a75a6029f3@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T153000Z
 DTEND:20261231T165000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Macomb
@@ -2487,7 +2257,7 @@ URL:https://www.suburbanicemacomb.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6226c49272ce8b4023e8ac166912f030@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T160000Z
 DTEND:20261231T180000Z
 SUMMARY:🏒 Stick & Puck – Fenton
@@ -2501,7 +2271,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:bd3207bf1cab7e0cd15900e6563a468a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T163000Z
 DTEND:20261231T175000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -2514,7 +2284,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:cca12aabf68e65e74d1538092f45dc73@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T163000Z
 DTEND:20261231T175000Z
 SUMMARY:🏒 Stick & Puck – Suburban Ice Rochester
@@ -2526,7 +2296,7 @@ URL:https://www.suburbanicerochester.com/public-skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e736bd5384fb7738a4fbafbb5c6d7c59@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T164500Z
 DTEND:20261231T180500Z
 SUMMARY:🏒 Stick & Puck – Novi Ice Arena
@@ -2538,7 +2308,7 @@ URL:https://www.noviicearena.com/public-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:c2063e57a4551044615dbd971b0ffada@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T170000Z
 DTEND:20261231T182000Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -2551,7 +2321,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:dc629b15d1d986fca70b2cc9b71eb796@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T170000Z
 DTEND:20261231T182000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -2564,7 +2334,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:b8277957cf67f678136c2ab233bd05df@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T170000Z
 DTEND:20261231T183000Z
 SUMMARY:🏒 Drop-In – Troy
@@ -2577,7 +2347,7 @@ URL:https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1
 END:VEVENT
 BEGIN:VEVENT
 UID:bb958383b32e3f9bad0aa3bee525b023@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T170000Z
 DTEND:20261231T185000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -2591,7 +2361,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:ce9fd63fbfb5a1b6909b3e63c66c80a4@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T170000Z
 DTEND:20261231T182000Z
 SUMMARY:🏒 Stick & Puck – East Lansing
@@ -2605,7 +2375,7 @@ URL:https://ice-finder.com/rinks/michigan/rink/biggby-coffee-ice-cube-east-
 END:VEVENT
 BEGIN:VEVENT
 UID:fc15ed05685f6f4adee5cbce0771e521@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T173000Z
 DTEND:20261231T183000Z
 SUMMARY:🏒 Stick & Puck – Troy
@@ -2618,7 +2388,7 @@ URL:https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1
 END:VEVENT
 BEGIN:VEVENT
 UID:fc4dfb7aa37590eb7450382864e01f85@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T180000Z
 DTEND:20261231T192000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -2631,7 +2401,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:88211bf3cff8105ec6c2c149702f844b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T184500Z
 DTEND:20261231T195000Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -2645,7 +2415,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:0ffc6dace3369c3c40a722aeaa2d88fc@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T190000Z
 DTEND:20261231T202000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -2658,7 +2428,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:60f064d074b4e91e51bfa13f08b4fc7b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20261231T213000Z
 DTEND:20261231T222000Z
 SUMMARY:🏒 Stick & Puck – Canton
@@ -2671,7 +2441,7 @@ URL:https://www.arcticarenas.com/page/show/3414762-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:b483bb2b293cf387415b0b2c59fb3c63@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270101T031000Z
 DTEND:20270101T043000Z
 SUMMARY:🏒 Drop-In – Plymouth
@@ -2686,7 +2456,7 @@ URL:https://www.usahockeyarena.com/page/show/1816981-adult-hockey-at-the-us
 END:VEVENT
 BEGIN:VEVENT
 UID:e536765f5648565f5d534a0c27b9bc5e@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270101T150000Z
 DTEND:20270101T162000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -2699,7 +2469,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:13b4e2826d364f4db96d950fad75a2e5@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270101T160000Z
 DTEND:20270101T172000Z
 SUMMARY:🏒 Drop-In – Burton
@@ -2713,7 +2483,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:714167c53d2186912cb8ad74d373641a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270101T170000Z
 DTEND:20270101T182000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -2725,8 +2495,21 @@ LOCATION:Biggby Ice Cube – Brighton
 URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:396ab7902f06d974438716fc56ea0ef7@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270101T170000Z
+DTEND:20270101T183000Z
+SUMMARY:🏒 Stick & Puck – Farmington Hills
+DESCRIPTION:Stick And Puck\nRink: Suburban Ice – Farmington Hills\n~32 mi
+  from Ann Arbor\nPrice: $15.00\nSource: ice-finder.com\nInfo: https://www.
+ suburbanicefarmingtonhills.com/public-skating\nConfirm with the rink — s
+ chedules change.
+LOCATION:Suburban Ice – Farmington Hills
+URL:https://www.suburbanicefarmingtonhills.com/public-skating
+END:VEVENT
+BEGIN:VEVENT
 UID:f787c033f6d8a92399443c770eacb64b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270101T170000Z
 DTEND:20270101T183000Z
 SUMMARY:🏒 Drop-In – Troy
@@ -2739,7 +2522,7 @@ URL:https://troy.frontline-connect.com/scheduleselect.cfm?fac=troy&facid=1
 END:VEVENT
 BEGIN:VEVENT
 UID:d1696c4700721b5193390434499f86ea@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270101T173000Z
 DTEND:20270101T183500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -2753,7 +2536,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:02aae842a9cace9f2654ca178f8807a7@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270101T180000Z
 DTEND:20270101T192000Z
 SUMMARY:🏒 Stick & Puck – Canton
@@ -2766,7 +2549,7 @@ URL:https://www.arcticarenas.com/page/show/3414762-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:b27817affba454c7f5361e3929dc8e9d@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270101T193000Z
 DTEND:20270101T203500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -2780,7 +2563,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:d1df93c06e126540577de7d4a570b158@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270101T210000Z
 DTEND:20270101T222000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -2793,7 +2576,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:7dc91736d18763274a796b62f430b325@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T003000Z
 DTEND:20270102T013500Z
 SUMMARY:🏒 Drop-In – Burton
@@ -2807,7 +2590,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:d144b7981104be77274387993519de5f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T014500Z
 DTEND:20270102T025000Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -2821,7 +2604,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:a1f964ad1c10772e7e5f3b9be73c8da9@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T134500Z
 DTEND:20270102T150500Z
 SUMMARY:🏒 Drop-In – Ann Arbor
@@ -2834,7 +2617,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:1faf9116b2ca7af8de30e2e5f5cb4337@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T140000Z
 DTEND:20270102T152000Z
 SUMMARY:🏒 Stick & Puck – Taylor Sportsplex
@@ -2846,7 +2629,7 @@ URL:https://www.cityoftaylor.com/1472/Stick-Puck
 END:VEVENT
 BEGIN:VEVENT
 UID:f87e94b1da57662146f2c2629aae9e42@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T143000Z
 DTEND:20270102T155000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -2859,7 +2642,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:da2893000647f3f38e192701db210e06@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T160000Z
 DTEND:20270102T165000Z
 SUMMARY:🏒 Stick & Puck – Westland
@@ -2872,7 +2655,7 @@ URL:https://cityofwestland.com/590/Mike-Modano-Ice-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:836a0641f33e81b739d18160e6931cd8@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T163000Z
 DTEND:20270102T175000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -2885,7 +2668,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:23cc8470d412d1a4733628a19825b7d8@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T170000Z
 DTEND:20270102T185000Z
 SUMMARY:🏒 Drop-In – Toledo\, OH
@@ -2897,7 +2680,7 @@ URL:https://ottawaparkrink.com/drop-in-hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:bfabbddeca075f1f97a039a84b8e51b7@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T174500Z
 DTEND:20270102T190500Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -2910,7 +2693,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:3221e82a0397b955da0f5a45955a5942@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T193000Z
 DTEND:20270102T212000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -2924,7 +2707,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:69e36cbc1203f915b7abd22384dd8a45@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T213000Z
 DTEND:20270102T225000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -2937,7 +2720,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:962831526573499472279ed8a7681b9d@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270102T233000Z
 DTEND:20270103T003500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -2951,7 +2734,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:9c46fe052a58f3fb41c432d4a067fe2c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T020000Z
 DTEND:20270103T030500Z
 SUMMARY:🏒 Stick & Puck – Burton
@@ -2965,7 +2748,7 @@ URL:https://crystal.frontline-connect.com/scheduleselect.cfm?fac=crystal&fa
 END:VEVENT
 BEGIN:VEVENT
 UID:175753b3199d79d371bdf27eb0c379e2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T120000Z
 DTEND:20270103T132000Z
 SUMMARY:🏒 Drop-In – Ann Arbor
@@ -2978,7 +2761,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:e20cf134defd71a919738e4ff04521a1@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T121500Z
 DTEND:20270103T133500Z
 SUMMARY:🏒 Drop-In – Chelsea
@@ -2991,7 +2774,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f478e1f516e7a5c401ee9eaba0a621ce@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T140000Z
 DTEND:20270103T153000Z
 SUMMARY:🏒 Drop-In – Trenton
@@ -3005,7 +2788,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:e174bedcfbf0331afbf3790e9d4778ec@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T150000Z
 DTEND:20270103T162000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3018,7 +2801,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:cb202875d441f78ebf8aeecd7ed1472e@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T150000Z
 DTEND:20270103T162000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -3031,7 +2814,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:b1c613e5b015ad5fecab0f49afbcdfda@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T163000Z
 DTEND:20270103T175000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -3044,7 +2827,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a71f1dc4dfcac63ea7d4b3c1d976d61b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T163000Z
 DTEND:20270103T180000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -3057,7 +2840,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:6a42c886b0339009a34bb4eff71e1c1e@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T170000Z
 DTEND:20270103T182000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3070,7 +2853,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:be59b60b3ca870f033cb688345c29dd0@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T190000Z
 DTEND:20270103T202000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3083,7 +2866,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:25cf23a551d6010b4c6a7f329423151f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270103T213000Z
 DTEND:20270103T225000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3096,7 +2879,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:abd4eeb5eec91f85a6247b02a9365aa6@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T010000Z
 DTEND:20270104T030000Z
 SUMMARY:🏒 Drop-In – Fenton
@@ -3110,7 +2893,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:0d098cbe4dd313c6468f7b895230a192@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T134500Z
 DTEND:20270104T145000Z
 SUMMARY:🏒 Drop-In – Flint
@@ -3122,7 +2905,7 @@ URL:https://www.810sportscomplex.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:32e070833cc35f3d3888d0893d954faa@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T140000Z
 DTEND:20270104T152000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3135,7 +2918,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:e59c49950ead11373e3b360f91685761@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T140000Z
 DTEND:20270104T153000Z
 SUMMARY:🏒 Drop-In – Trenton
@@ -3149,7 +2932,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:17a9e0b2faf4b0c9976634c734620e32@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T150000Z
 DTEND:20270104T162000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -3162,7 +2945,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:8a66f70cfbea99fd033946f84e6793a2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T150000Z
 DTEND:20270104T162000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -3175,7 +2958,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:9974a207b84828d15c1b4e97bad1a982@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T160000Z
 DTEND:20270104T172000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3188,7 +2971,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a0bb72bd5aa2ff87ed64b67b58ed8c65@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T160000Z
 DTEND:20270104T172000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -3200,7 +2983,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:ce4dbc5d67533ba3dc63f44fdbab0296@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T160000Z
 DTEND:20270104T190000Z
 SUMMARY:🏒 Drop-In – Fenton
@@ -3214,7 +2997,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:7dc67b949635042722c1ce8a363ceabf@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T163000Z
 DTEND:20270104T175000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -3227,7 +3010,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:64e9de8b8770f73c1833a783b4b70330@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T170000Z
 DTEND:20270104T182000Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -3240,7 +3023,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a412e87395ae3677b29362fb483c6d27@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T170000Z
 DTEND:20270104T182000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -3253,7 +3036,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:9b4831ef6e1f5046e994256065b0b700@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T170000Z
 DTEND:20270104T185000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -3267,7 +3050,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:f848e0d292fc03c9d8496b1a79b752f6@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T173000Z
 DTEND:20270104T185000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -3279,7 +3062,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:a70c0388ff60aa5827b1bc3cbdfad7ab@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T173000Z
 DTEND:20270104T203000Z
 SUMMARY:🏒 Stick & Puck – Allen Park
@@ -3292,7 +3075,7 @@ URL:https://cityofallenpark.org/calendar.php
 END:VEVENT
 BEGIN:VEVENT
 UID:b2ab3437f46f5336cc7cd281e42dc6b2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T180000Z
 DTEND:20270104T192000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3305,7 +3088,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:5285bebcce7ace2f9c6385b1ec8a08a0@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T180000Z
 DTEND:20270104T192000Z
 SUMMARY:🏒 Stick & Puck – Flint
@@ -3317,7 +3100,7 @@ URL:https://www.810sportscomplex.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:16a21b004b45a04f3f1898e92a8cf88d@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T190000Z
 DTEND:20270104T200000Z
 SUMMARY:🏒 Drop-In – Fenton
@@ -3331,7 +3114,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:53981bd650f11a47ba51163762f6bad7@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T200000Z
 DTEND:20270104T213000Z
 SUMMARY:🏒 Stick & Puck – Fenton
@@ -3345,7 +3128,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:a529ba56cde57073dc23c28dc7ec4dbb@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270104T223000Z
 DTEND:20270104T232000Z
 SUMMARY:🏒 Stick & Puck – Westland
@@ -3358,7 +3141,7 @@ URL:https://cityofwestland.com/590/Mike-Modano-Ice-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:732bb1111344631dfaadeef443adc853@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T140000Z
 DTEND:20270105T155000Z
 SUMMARY:🏒 Stick & Puck – Wyandotte
@@ -3373,7 +3156,7 @@ URL:https://www.wyandottemi.gov/Facilities/Facility/Details/Benjamin-F-Yack
 END:VEVENT
 BEGIN:VEVENT
 UID:0b1e8c1593658c00c330af917efcbf06@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T150000Z
 DTEND:20270105T162000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -3386,7 +3169,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a2458dcdca0ea8e1a3b4a056a3391535@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T150000Z
 DTEND:20270105T162000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3399,7 +3182,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f5c57e01b9c8000c6885849e53e778c8@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T150000Z
 DTEND:20270105T163000Z
 SUMMARY:🏒 Stick & Puck – Trenton
@@ -3413,7 +3196,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:f02a7e1832486b758b47d6e524b7bd42@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T150000Z
 DTEND:20270105T162000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -3426,7 +3209,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:3a87fdcb0fd3e8e4af895f414efd09da@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T160000Z
 DTEND:20270105T190000Z
 SUMMARY:🏒 Drop-In – Fenton
@@ -3440,7 +3223,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:da45b68cebd75b24a0ee7e80e360df52@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T163000Z
 DTEND:20270105T175000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -3453,7 +3236,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:d54a8ecee7f06b6f045c1a6287cad3cb@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T170000Z
 DTEND:20270105T182000Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -3466,7 +3249,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:24748637efe570a03e517a21bbfc882a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T170000Z
 DTEND:20270105T182000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3479,7 +3262,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:e035b13154a975f711d799958ea64796@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T170000Z
 DTEND:20270105T185000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -3493,7 +3276,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:5e9a4bac0911837b11875c256c4faca9@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T180000Z
 DTEND:20270105T192000Z
 SUMMARY:🏒 Stick & Puck – Flint
@@ -3505,7 +3288,7 @@ URL:https://www.810sportscomplex.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:d9051b11b43eebc29c8959013c91f12d@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T183000Z
 DTEND:20270105T195000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -3518,7 +3301,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:d6c534d0908b8c413e5da75111edbd06@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T183000Z
 DTEND:20270105T203000Z
 SUMMARY:🏒 Stick & Puck – Allen Park
@@ -3531,7 +3314,7 @@ URL:https://cityofallenpark.org/calendar.php
 END:VEVENT
 BEGIN:VEVENT
 UID:63f9ac563f9ec2719b90e0842bccdaa3@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T190000Z
 DTEND:20270105T202000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3544,7 +3327,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a8e42811ccd27fb8b39b3040054aaa6b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270105T200000Z
 DTEND:20270105T213000Z
 SUMMARY:🏒 Stick & Puck – Fenton
@@ -3558,7 +3341,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:e0ad4ebdde7fb7181738ab71f327be9a@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T013000Z
 DTEND:20270106T043000Z
 SUMMARY:🏒 Drop-In – Fenton
@@ -3572,7 +3355,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:ee02939b36b192b2444c86e8249bc39b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T031000Z
 DTEND:20270106T043000Z
 SUMMARY:🏒 Drop-In – Plymouth
@@ -3587,7 +3370,7 @@ URL:https://www.usahockeyarena.com/page/show/1816981-adult-hockey-at-the-us
 END:VEVENT
 BEGIN:VEVENT
 UID:8a8d3fe64278ce0686355a51c6498350@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T134500Z
 DTEND:20270106T145000Z
 SUMMARY:🏒 Drop-In – Flint
@@ -3599,7 +3382,7 @@ URL:https://www.810sportscomplex.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ecddbb0c354e3122cb80628d11af189@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T140000Z
 DTEND:20270106T155000Z
 SUMMARY:🏒 Stick & Puck – Wyandotte
@@ -3614,7 +3397,7 @@ URL:https://www.wyandottemi.gov/Facilities/Facility/Details/Benjamin-F-Yack
 END:VEVENT
 BEGIN:VEVENT
 UID:ce94f84342a352c415d86d8563234d54@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T140000Z
 DTEND:20270106T153000Z
 SUMMARY:🏒 Drop-In – Trenton
@@ -3628,7 +3411,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
 END:VEVENT
 BEGIN:VEVENT
 UID:797be1191fb44d04c40f69f866d2329b@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T150000Z
 DTEND:20270106T162000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -3641,7 +3424,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:49006408331b97f9f37cec59bc011da2@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T150000Z
 DTEND:20270106T162000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3654,7 +3437,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:3448bea30b3b76577aec89fc99aac4dc@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T150000Z
 DTEND:20270106T162000Z
 SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
@@ -3667,7 +3450,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:896dd9633977db583a61ab77fe1a1a59@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T160000Z
 DTEND:20270106T172000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -3679,7 +3462,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:e64704ead83145d6fe3c97c1ca26d6a7@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T160000Z
 DTEND:20270106T190000Z
 SUMMARY:🏒 Drop-In – Fenton
@@ -3693,7 +3476,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:0e7edd516fb149e202a2d952b473b8b0@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T163000Z
 DTEND:20270106T175000Z
 SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
@@ -3706,7 +3489,7 @@ URL:https://www.hazelparkicearena.com/programs/stick-and-puck
 END:VEVENT
 BEGIN:VEVENT
 UID:71104f9584bd28c690bbeaa1c23b2132@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T170000Z
 DTEND:20270106T182000Z
 SUMMARY:🏒 Stick & Puck – Ann Arbor
@@ -3719,7 +3502,7 @@ URL:https://bondsports.co/org/246/262/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:10c9b77a79268248c23c92df7db84513@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T170000Z
 DTEND:20270106T182000Z
 SUMMARY:🏒 Stick & Puck – Chelsea
@@ -3732,7 +3515,7 @@ URL:https://bondsports.co/org/474/529/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:1ba443e7f6102dff65923bb146015223@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T170000Z
 DTEND:20270106T182000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3745,7 +3528,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f6f8212e6b88c64a2903a61c58788064@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T170000Z
 DTEND:20270106T182000Z
 SUMMARY:🏒 Stick & Puck – Southgate Civic Arena
@@ -3757,7 +3540,7 @@ URL:https://www.southgatemi.gov/departments/parks_recreation/index.php
 END:VEVENT
 BEGIN:VEVENT
 UID:5906ea86fdf47807c8db070ae06d75d0@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T170000Z
 DTEND:20270106T185000Z
 SUMMARY:🏒 Drop-In – Sylvania\, OH
@@ -3771,7 +3554,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
 END:VEVENT
 BEGIN:VEVENT
 UID:504ac9c6617f4276f1aa83122f97fa50@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T173000Z
 DTEND:20270106T185000Z
 SUMMARY:🏒 Stick & Puck – Hartland Ice House
@@ -3783,7 +3566,7 @@ URL:https://www.hartlandicehouse.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:797fbcb923dffd653aebb8207259ff8f@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T173000Z
 DTEND:20270106T213000Z
 SUMMARY:🏒 Stick & Puck – Allen Park
@@ -3796,7 +3579,7 @@ URL:https://cityofallenpark.org/calendar.php
 END:VEVENT
 BEGIN:VEVENT
 UID:3d201f4f20ad7e0f3b924c2990c95588@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T180000Z
 DTEND:20270106T192000Z
 SUMMARY:🏒 Stick & Puck – Flint
@@ -3808,7 +3591,7 @@ URL:https://www.810sportscomplex.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:59f7624900d72b02ad113b1e5ab98e38@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T190000Z
 DTEND:20270106T202000Z
 SUMMARY:🏒 Stick & Puck – Brighton
@@ -3821,7 +3604,7 @@ URL:https://bondsports.co/org/353/386/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:cf8e86fe9d2c5fca77f10264dc73b617@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T190000Z
 DTEND:20270106T200000Z
 SUMMARY:🏒 Drop-In – Fenton
@@ -3835,7 +3618,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:805830748342b9b4288eb76aab1e715c@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270106T200000Z
 DTEND:20270106T220000Z
 SUMMARY:🏒 Stick & Puck – Fenton
@@ -3849,7 +3632,7 @@ URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
 END:VEVENT
 BEGIN:VEVENT
 UID:1f3dbea68a01694dcff7d41bc84e1311@mdh
-DTSTAMP:20261224T173602Z
+DTSTAMP:20261225T173119Z
 DTSTART:20270107T020000Z
 DTEND:20270107T032000Z
 SUMMARY:🏒 Drop-In – Taylor Sportsplex
@@ -3858,5 +3641,246 @@ DESCRIPTION:Mike Haidar Drop In\nRink: Taylor Sportsplex\n~30 mi from Ann A
  \nConfirm with the rink — schedules change.
 LOCATION:Taylor Sportsplex
 URL:https://www.cityoftaylor.com/1472/Stick-Puck
+END:VEVENT
+BEGIN:VEVENT
+UID:528f9acfef9d8be3753a8b31fc90aa9a@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T140000Z
+DTEND:20270107T155000Z
+SUMMARY:🏒 Stick & Puck – Wyandotte
+DESCRIPTION:Sticks & Pucks\nRink: Yack Arena – Wyandotte\n~37 mi from Ann
+  Arbor\nPrice: $5\nRegular weekly time from the rink's website — holiday
+ s/cancellations not reflected.\nSource: rink website (weekly schedule)\nIn
+ fo: https://www.wyandottemi.gov/Facilities/Facility/Details/Benjamin-F-Yac
+ k-Arena-3\nConfirm with the rink — schedules change.
+LOCATION:Yack Arena – Wyandotte
+URL:https://www.wyandottemi.gov/Facilities/Facility/Details/Benjamin-F-Yack
+ -Arena-3
+END:VEVENT
+BEGIN:VEVENT
+UID:7a0da0d036e67aa09a5a25694f22ecac@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T140000Z
+DTEND:20270107T153000Z
+SUMMARY:🏒 Stick & Puck – Trenton
+DESCRIPTION:Senior Sticks & Pucks\nRink: Kennedy Recreation Center – Tren
+ ton\n~38 mi from Ann Arbor\nSource: DaySmart\nInfo: https://apps.daysmartr
+ ecreation.com/dash/x/#/online/trenton/event-registration\nConfirm with the
+  rink — schedules change.
+LOCATION:Kennedy Recreation Center – Trenton
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
+ tration
+END:VEVENT
+BEGIN:VEVENT
+UID:3d58b1d4a3c940be731f2e57a797a9ee@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T150000Z
+DTEND:20270107T162000Z
+SUMMARY:🏒 Stick & Puck – Chelsea
+DESCRIPTION:Sticks and Pucks\nRink: Biggby Ice Cube – Chelsea\n~16 mi fro
+ m Ann Arbor\nPrice: $15\nIce: North Rink\nSource: Bond Sports\nInfo: https
+ ://bondsports.co/org/474/529/schedule\nConfirm with the rink — schedules
+  change.
+LOCATION:Biggby Ice Cube – Chelsea
+URL:https://bondsports.co/org/474/529/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2a4428bed34885baa3fab607a6b1a199@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T150000Z
+DTEND:20270107T162000Z
+SUMMARY:🏒 Stick & Puck – Brighton
+DESCRIPTION:Sticks & Pucks\nRink: Biggby Ice Cube – Brighton\n~22 mi from
+  Ann Arbor\nPrice: $12\nIce: East Rink\nSource: Bond Sports\nInfo: https:/
+ /bondsports.co/org/353/386/schedule\nConfirm with the rink — schedules c
+ hange.
+LOCATION:Biggby Ice Cube – Brighton
+URL:https://bondsports.co/org/353/386/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:8e4477983a158b6f381e8b2a47a63c8a@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T150000Z
+DTEND:20270107T162000Z
+SUMMARY:🏒 Stick & Puck – Hazel Park Ice Arena
+DESCRIPTION:Stick & Puck\nRink: Hazel Park Ice Arena\n~47 mi from Ann Arbor
+ \nIce: Hazel Park Ice Arena Pro\nSource: Bond Sports\nInfo: https://www.ha
+ zelparkicearena.com/programs/stick-and-puck\nConfirm with the rink — sch
+ edules change.
+LOCATION:Hazel Park Ice Arena
+URL:https://www.hazelparkicearena.com/programs/stick-and-puck
+END:VEVENT
+BEGIN:VEVENT
+UID:e5be44063e4850c628811a3845fae49a@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T153000Z
+DTEND:20270107T170000Z
+SUMMARY:🏒 Drop-In – Trenton
+DESCRIPTION:Senior Drop In\nRink: Kennedy Recreation Center – Trenton\n~3
+ 8 mi from Ann Arbor\nSource: DaySmart\nInfo: https://apps.daysmartrecreati
+ on.com/dash/x/#/online/trenton/event-registration\nConfirm with the rink 
+ — schedules change.
+LOCATION:Kennedy Recreation Center – Trenton
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/trenton/event-regis
+ tration
+END:VEVENT
+BEGIN:VEVENT
+UID:2ed4896a3654c25f5df90e6f13b011bd@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T160000Z
+DTEND:20270107T190000Z
+SUMMARY:🏒 Drop-In – Fenton
+DESCRIPTION:Lunch Time Shinny\nRink: The Barn – Fenton\n~45 mi from Ann A
+ rbor\nIce: Ice Rink\nSource: All Star Rec Manager\nInfo: https://allstarre
+ cmanager.com/calendar.html?organizationid=11&locationid=54\nConfirm with t
+ he rink — schedules change.
+LOCATION:The Barn – Fenton
+URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
+ d=54
+END:VEVENT
+BEGIN:VEVENT
+UID:f1dafe08ff38ccb298821b3b77012e9a@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T163000Z
+DTEND:20270107T175000Z
+SUMMARY:🏒 Drop-In – Hazel Park Ice Arena
+DESCRIPTION:18+ Drop-In Hockey\nRink: Hazel Park Ice Arena\n~47 mi from Ann
+  Arbor\nIce: Hazel Park Ice Arena Pro\nSource: Bond Sports\nInfo: https://
+ www.hazelparkicearena.com/programs/stick-and-puck\nConfirm with the rink 
+ — schedules change.
+LOCATION:Hazel Park Ice Arena
+URL:https://www.hazelparkicearena.com/programs/stick-and-puck
+END:VEVENT
+BEGIN:VEVENT
+UID:62e46de44ef73d4d6f037b54b09587f1@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T170000Z
+DTEND:20270107T182000Z
+SUMMARY:🏒 Stick & Puck – Ann Arbor
+DESCRIPTION:Adult Sticks & Pucks\nRink: Biggby Ice Cube – Ann Arbor\n~3 m
+ i from Ann Arbor\nPrice: $10\nIce: VAR Ann Arbor Ice Cube Varsity Rink\nSo
+ urce: Bond Sports\nInfo: https://bondsports.co/org/246/262/schedule\nConfi
+ rm with the rink — schedules change.
+LOCATION:Biggby Ice Cube – Ann Arbor
+URL:https://bondsports.co/org/246/262/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:c6f38d8025c44f2b16804a825a40f689@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T170000Z
+DTEND:20270107T182000Z
+SUMMARY:🏒 Stick & Puck – Chelsea
+DESCRIPTION:Sticks and Pucks\nRink: Biggby Ice Cube – Chelsea\n~16 mi fro
+ m Ann Arbor\nPrice: $15\nIce: North Rink\nSource: Bond Sports\nInfo: https
+ ://bondsports.co/org/474/529/schedule\nConfirm with the rink — schedules
+  change.
+LOCATION:Biggby Ice Cube – Chelsea
+URL:https://bondsports.co/org/474/529/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:99da0a66f35b9092e7903d769587128b@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T170000Z
+DTEND:20270107T182000Z
+SUMMARY:🏒 Stick & Puck – Brighton
+DESCRIPTION:Sticks & Pucks\nRink: Biggby Ice Cube – Brighton\n~22 mi from
+  Ann Arbor\nPrice: $12\nIce: East Rink\nSource: Bond Sports\nInfo: https:/
+ /bondsports.co/org/353/386/schedule\nConfirm with the rink — schedules c
+ hange.
+LOCATION:Biggby Ice Cube – Brighton
+URL:https://bondsports.co/org/353/386/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:ec605c7e310fc23b8d6c1816bca78263@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T170000Z
+DTEND:20270107T185000Z
+SUMMARY:🏒 Drop-In – Sylvania\, OH
+DESCRIPTION:ADI\nRink: Tam-O-Shanter Ice Rink – Sylvania\, OH\n~58 mi fro
+ m Ann Arbor\nPrice: $10\nSource: DaySmart\nInfo: https://apps.daysmartrecr
+ eation.com/dash/x/#/online/tamoshanter/event-registration\nConfirm with th
+ e rink — schedules change.
+LOCATION:Tam-O-Shanter Ice Rink – Sylvania\, OH
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/tamoshanter/event-r
+ egistration
+END:VEVENT
+BEGIN:VEVENT
+UID:b867281e9067d1534230d8c21aeda702@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T180000Z
+DTEND:20270107T192000Z
+SUMMARY:🏒 Stick & Puck – Flint
+DESCRIPTION:Stick & Puck\nRink: 810 Sports Complex – Flint\n~55 mi from A
+ nn Arbor\nSource: rink website (Wix Events)\nInfo: https://www.810sportsco
+ mplex.com/\nConfirm with the rink — schedules change.
+LOCATION:810 Sports Complex – Flint
+URL:https://www.810sportscomplex.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:af4239af5e9743af5e2ff0ece5458a44@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T183000Z
+DTEND:20270107T203000Z
+SUMMARY:🏒 Stick & Puck – Allen Park
+DESCRIPTION:Sticks and Pucks\nRink: Frank J. Lada Civic Arena – Allen Par
+ k\n~37 mi from Ann Arbor\nSource: Allen Park city calendar\nInfo: https://
+ cityofallenpark.org/calendar.php\nConfirm with the rink — schedules chan
+ ge.
+LOCATION:Frank J. Lada Civic Arena – Allen Park
+URL:https://cityofallenpark.org/calendar.php
+END:VEVENT
+BEGIN:VEVENT
+UID:d2fe3e4cfdbbc583c99b747816ca0375@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T190000Z
+DTEND:20270107T202000Z
+SUMMARY:🏒 Stick & Puck – Brighton
+DESCRIPTION:Sticks & Pucks\nRink: Biggby Ice Cube – Brighton\n~22 mi from
+  Ann Arbor\nPrice: $12\nIce: East Rink\nSource: Bond Sports\nInfo: https:/
+ /bondsports.co/org/353/386/schedule\nConfirm with the rink — schedules c
+ hange.
+LOCATION:Biggby Ice Cube – Brighton
+URL:https://bondsports.co/org/353/386/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:441c8f37af4822e70a61a6c263a0175f@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:🏒 Stick & Puck – Fenton
+DESCRIPTION:Stick & Puck\nRink: The Barn – Fenton\n~45 mi from Ann Arbor\
+ nIce: Ice Rink\nSource: All Star Rec Manager\nInfo: https://allstarrecmana
+ ger.com/calendar.html?organizationid=11&locationid=54\nConfirm with the ri
+ nk — schedules change.
+LOCATION:The Barn – Fenton
+URL:https://allstarrecmanager.com/calendar.html?organizationid=11&locationi
+ d=54
+END:VEVENT
+BEGIN:VEVENT
+UID:8a0e1ea309932d3c8d06074323b6775c@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270108T013000Z
+DTEND:20270108T025000Z
+SUMMARY:🏒 Drop-In – Southgate Civic Arena
+DESCRIPTION:Women's Drop In - Kat\nRink: Southgate Civic Arena\n~35 mi from
+  Ann Arbor\nSource: DaySmart\nInfo: https://www.southgatemi.gov/department
+ s/parks_recreation/index.php\nConfirm with the rink — schedules change.
+LOCATION:Southgate Civic Arena
+URL:https://www.southgatemi.gov/departments/parks_recreation/index.php
+END:VEVENT
+BEGIN:VEVENT
+UID:1a1e66913df4ec74a3f3463f4c67a77e@mdh
+DTSTAMP:20261225T173119Z
+DTSTART:20270108T031000Z
+DTEND:20270108T043000Z
+SUMMARY:🏒 Drop-In – Plymouth
+DESCRIPTION:Adult Drop-In Hockey (Ed's Hockey)\nRink: USA Hockey Arena – 
+ Plymouth\n~22 mi from Ann Arbor\nRegular weekly time from the rink's websi
+ te — holidays/cancellations not reflected.\nSource: rink website (weekly
+  schedule)\nInfo: https://www.usahockeyarena.com/page/show/1816981-adult-h
+ ockey-at-the-usa-hockey-arena\nConfirm with the rink — schedules change.
+LOCATION:USA Hockey Arena – Plymouth
+URL:https://www.usahockeyarena.com/page/show/1816981-adult-hockey-at-the-us
+ a-hockey-arena
 END:VEVENT
 END:VCALENDAR
