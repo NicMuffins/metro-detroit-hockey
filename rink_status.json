@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T17:31:19Z",
+  "generated_at": "2026-12-26T16:48:04Z",
   "window": [
-    "2026-12-25",
-    "2027-01-07"
+    "2026-12-26",
+    "2027-01-08"
   ],
-  "total_sessions": 296,
+  "total_sessions": 311,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 20,
+      "sessions": 21,
       "error": null
     },
     {
@@ -31,14 +31,14 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 28,
+      "sessions": 29,
       "error": null
     },
     {
       "id": "biggby-brighton",
       "name": "Biggby Ice Cube \u2013 Brighton",
       "source": "bond",
-      "sessions": 31,
+      "sessions": 33,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "id": "hartland",
       "name": "Hartland Ice House",
       "source": "finnly",
-      "sessions": 12,
+      "sessions": 14,
       "error": null
     },
     {
@@ -108,14 +108,14 @@
       "id": "southgate",
       "name": "Southgate Civic Arena",
       "source": "daysmart",
-      "sessions": 3,
+      "sessions": 4,
       "error": null
     },
     {
       "id": "allen-park",
       "name": "Frank J. Lada Civic Arena \u2013 Allen Park",
       "source": "allen_park",
-      "sessions": 7,
+      "sessions": 8,
       "error": null
     },
     {
@@ -137,7 +137,7 @@
       "id": "trenton",
       "name": "Kennedy Recreation Center \u2013 Trenton",
       "source": "daysmart",
-      "sessions": 12,
+      "sessions": 13,
       "error": null
     },
     {
@@ -151,14 +151,14 @@
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 13,
+      "sessions": 16,
       "error": null
     },
     {
       "id": "hazel-park",
       "name": "Hazel Park Ice Arena",
       "source": "bond",
-      "sessions": 22,
+      "sessions": 24,
       "error": null
     },
     {
@@ -186,14 +186,14 @@
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 8,
+      "sessions": 10,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 20,
+      "sessions": 18,
       "error": null
     },
     {
@@ -207,14 +207,14 @@
       "id": "tam-o-shanter",
       "name": "Tam-O-Shanter Ice Rink \u2013 Sylvania, OH",
       "source": "daysmart",
-      "sessions": 11,
+      "sessions": 12,
       "error": null
     },
     {
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 3,
+      "sessions": 4,
       "error": null
     },
     {
@@ -228,7 +228,7 @@
       "id": "biggby-east-lansing",
       "name": "Biggby Ice Cube \u2013 East Lansing",
       "source": "ice_finder",
-      "sessions": 10,
+      "sessions": 9,
       "error": null
     },
     {
