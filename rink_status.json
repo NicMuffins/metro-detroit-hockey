@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T21:24:20Z",
+  "generated_at": "2026-12-29T18:36:26Z",
   "window": [
-    "2026-12-28",
-    "2027-01-10"
+    "2026-12-29",
+    "2027-01-11"
   ],
-  "total_sessions": 276,
+  "total_sessions": 285,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 20,
+      "sessions": 19,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 25,
+      "sessions": 24,
       "error": null
     },
     {
@@ -59,7 +59,7 @@
       "id": "canton",
       "name": "Arctic Edge Ice Arena \u2013 Canton",
       "source": "ics",
-      "sessions": 5,
+      "sessions": 4,
       "error": null
     },
     {
@@ -80,14 +80,14 @@
       "id": "taylor",
       "name": "Taylor Sportsplex",
       "source": "daysmart",
-      "sessions": 15,
+      "sessions": 14,
       "error": null
     },
     {
       "id": "suburban-farmington-hills",
       "name": "Suburban Ice \u2013 Farmington Hills",
       "source": "ice_finder",
-      "sessions": 14,
+      "sessions": 15,
       "error": null
     },
     {
@@ -122,14 +122,15 @@
       "id": "wyandotte",
       "name": "Yack Arena \u2013 Wyandotte",
       "source": "static_weekly",
-      "sessions": 0,
-      "error": "UnexpectedAlertPresentException: Alert Text: Cannot determine your current location.\nMessage: unexpected alert open: {Alert text : Cannot determine your current location.}\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55f6bf3b8eca <unknown>\n#1 0x55f6bebbe275 <unknown>\n#2 0x55f6bec3bec7 <un"
+      "sessions": 6,
+      "error": null,
+      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5561 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
       "name": "Jackson Optimist Ice Arena \u2013 Jackson",
       "source": "jackson_vision",
-      "sessions": 4,
+      "sessions": 3,
       "error": null
     },
     {
@@ -143,14 +144,14 @@
       "id": "southfield",
       "name": "Southfield Sports Arena",
       "source": "static_weekly",
-      "sessions": 2,
+      "sessions": 1,
       "error": null
     },
     {
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 16,
+      "sessions": 20,
       "error": null
     },
     {
@@ -178,21 +179,21 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 5,
+      "sessions": 15,
       "error": null
     },
     {
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 9,
+      "sessions": 11,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 19,
+      "sessions": 16,
       "error": null
     },
     {
@@ -206,21 +207,21 @@
       "id": "tam-o-shanter",
       "name": "Tam-O-Shanter Ice Rink \u2013 Sylvania, OH",
       "source": "daysmart",
-      "sessions": 10,
+      "sessions": 11,
       "error": null
     },
     {
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 5,
+      "sessions": 2,
       "error": null
     },
     {
       "id": "suburban-rochester",
       "name": "Suburban Ice Rochester",
       "source": "ice_finder",
-      "sessions": 4,
+      "sessions": 2,
       "error": null
     },
     {
@@ -234,7 +235,7 @@
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 11,
+      "sessions": 10,
       "error": null
     }
   ]
