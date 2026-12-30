@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T18:36:26Z",
+  "generated_at": "2026-12-30T22:03:08Z",
   "window": [
-    "2026-12-29",
-    "2027-01-11"
+    "2026-12-30",
+    "2027-01-12"
   ],
-  "total_sessions": 285,
+  "total_sessions": 266,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 19,
+      "sessions": 18,
       "error": null
     },
     {
@@ -31,14 +31,14 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 24,
+      "sessions": 23,
       "error": null
     },
     {
       "id": "biggby-brighton",
       "name": "Biggby Ice Cube \u2013 Brighton",
       "source": "bond",
-      "sessions": 32,
+      "sessions": 31,
       "error": null
     },
     {
@@ -59,14 +59,14 @@
       "id": "canton",
       "name": "Arctic Edge Ice Arena \u2013 Canton",
       "source": "ics",
-      "sessions": 4,
+      "sessions": 3,
       "error": null
     },
     {
       "id": "eddie-edgar",
       "name": "Eddie Edgar Ice Arena \u2013 Livonia",
       "source": "eddie_edgar",
-      "sessions": 1,
+      "sessions": 0,
       "error": null
     },
     {
@@ -80,21 +80,21 @@
       "id": "taylor",
       "name": "Taylor Sportsplex",
       "source": "daysmart",
-      "sessions": 14,
+      "sessions": 13,
       "error": null
     },
     {
       "id": "suburban-farmington-hills",
       "name": "Suburban Ice \u2013 Farmington Hills",
       "source": "ice_finder",
-      "sessions": 15,
+      "sessions": 9,
       "error": null
     },
     {
       "id": "hartland",
       "name": "Hartland Ice House",
       "source": "finnly",
-      "sessions": 14,
+      "sessions": 11,
       "error": null
     },
     {
@@ -124,13 +124,13 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Attention Required! | Cloudflare', 5561 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Just a moment...', 45305 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
       "name": "Jackson Optimist Ice Arena \u2013 Jackson",
       "source": "jackson_vision",
-      "sessions": 3,
+      "sessions": 1,
       "error": null
     },
     {
@@ -151,7 +151,7 @@
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 20,
+      "sessions": 22,
       "error": null
     },
     {
@@ -193,7 +193,7 @@
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 16,
+      "sessions": 13,
       "error": null
     },
     {
@@ -207,14 +207,14 @@
       "id": "tam-o-shanter",
       "name": "Tam-O-Shanter Ice Rink \u2013 Sylvania, OH",
       "source": "daysmart",
-      "sessions": 11,
+      "sessions": 10,
       "error": null
     },
     {
       "id": "big-boy-fraser",
       "name": "Big Boy Arena \u2013 Fraser",
       "source": "ezfacility",
-      "sessions": 2,
+      "sessions": 4,
       "error": null
     },
     {
@@ -228,14 +228,14 @@
       "id": "biggby-east-lansing",
       "name": "Biggby Ice Cube \u2013 East Lansing",
       "source": "ice_finder",
-      "sessions": 6,
+      "sessions": 5,
       "error": null
     },
     {
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 10,
+      "sessions": 7,
       "error": null
     }
   ]
