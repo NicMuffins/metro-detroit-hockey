@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T22:03:08Z",
+  "generated_at": "2026-12-31T18:29:14Z",
   "window": [
-    "2026-12-30",
-    "2027-01-12"
+    "2026-12-31",
+    "2027-01-13"
   ],
-  "total_sessions": 266,
+  "total_sessions": 255,
   "rinks": [
     {
       "id": "biggby-ann-arbor",
       "name": "Biggby Ice Cube \u2013 Ann Arbor",
       "source": "bond",
-      "sessions": 18,
+      "sessions": 17,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "id": "biggby-chelsea",
       "name": "Biggby Ice Cube \u2013 Chelsea",
       "source": "bond",
-      "sessions": 23,
+      "sessions": 22,
       "error": null
     },
     {
@@ -59,7 +59,7 @@
       "id": "canton",
       "name": "Arctic Edge Ice Arena \u2013 Canton",
       "source": "ics",
-      "sessions": 3,
+      "sessions": 2,
       "error": null
     },
     {
@@ -80,21 +80,21 @@
       "id": "taylor",
       "name": "Taylor Sportsplex",
       "source": "daysmart",
-      "sessions": 13,
+      "sessions": 11,
       "error": null
     },
     {
       "id": "suburban-farmington-hills",
       "name": "Suburban Ice \u2013 Farmington Hills",
       "source": "ice_finder",
-      "sessions": 9,
+      "sessions": 8,
       "error": null
     },
     {
       "id": "hartland",
       "name": "Hartland Ice House",
       "source": "finnly",
-      "sessions": 11,
+      "sessions": 10,
       "error": null
     },
     {
@@ -124,14 +124,14 @@
       "source": "static_weekly",
       "sessions": 6,
       "error": null,
-      "warning": "couldn't check the rink page today (got 'Just a moment...', 45305 bytes); posted the usual weekly times"
+      "warning": "couldn't check the rink page today (got 'Just a moment...', 45317 bytes); posted the usual weekly times"
     },
     {
       "id": "jackson",
       "name": "Jackson Optimist Ice Arena \u2013 Jackson",
       "source": "jackson_vision",
-      "sessions": 1,
-      "error": null
+      "sessions": 0,
+      "error": "RuntimeError: no usable sessions from schedule image(s); found images for [(2026, 12)]; model returned [{\"day\": 2, \"type\": \"Stick & Puck\", \"start\": \"4:30 PM\", \"end\": \"5:50 PM\"}, {\"day\": 7, \"type\": \"Stick & Puck\", \"start\": \"2:00 PM\", \"end\": \"3:20 PM\"}, {\"day\": 9, \"type\": \"Stick & Puck\", \"start\": \"4:3"
     },
     {
       "id": "trenton",
@@ -144,14 +144,14 @@
       "id": "southfield",
       "name": "Southfield Sports Arena",
       "source": "static_weekly",
-      "sessions": 1,
+      "sessions": 0,
       "error": null
     },
     {
       "id": "the-barn-fenton",
       "name": "The Barn \u2013 Fenton",
       "source": "allstar",
-      "sessions": 22,
+      "sessions": 25,
       "error": null
     },
     {
@@ -179,28 +179,28 @@
       "id": "royal-oak",
       "name": "John Lindell Ice Arena \u2013 Royal Oak",
       "source": "ics",
-      "sessions": 15,
+      "sessions": 14,
       "error": null
     },
     {
       "id": "810-flint",
       "name": "810 Sports Complex \u2013 Flint",
       "source": "wix_events",
-      "sessions": 11,
+      "sessions": 13,
       "error": null
     },
     {
       "id": "crystal-fieldhouse",
       "name": "Crystal Fieldhouse \u2013 Burton",
       "source": "frontline",
-      "sessions": 13,
+      "sessions": 9,
       "error": null
     },
     {
       "id": "troy",
       "name": "Buffalo Wild Wings Arena \u2013 Troy",
       "source": "frontline",
-      "sessions": 6,
+      "sessions": 3,
       "error": null
     },
     {
@@ -221,21 +221,21 @@
       "id": "suburban-rochester",
       "name": "Suburban Ice Rochester",
       "source": "ice_finder",
-      "sessions": 2,
+      "sessions": 5,
       "error": null
     },
     {
       "id": "biggby-east-lansing",
       "name": "Biggby Ice Cube \u2013 East Lansing",
       "source": "ice_finder",
-      "sessions": 5,
+      "sessions": 4,
       "error": null
     },
     {
       "id": "suburban-macomb",
       "name": "Suburban Ice Macomb",
       "source": "ice_finder",
-      "sessions": 7,
+      "sessions": 5,
       "error": null
     }
   ]
